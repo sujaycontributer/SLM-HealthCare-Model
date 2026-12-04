@@ -1,0 +1,1473 @@
+{
+ "OD": [
+  {
+   "expansion": "once daily",
+   "keywords": [
+    "tablet",
+    "morning",
+    "dose",
+    "capsule",
+    "per day",
+    "every morning"
+   ],
+   "removed_by_blinding": [
+    "tab",
+    "mg",
+    "daily",
+    "cap"
+   ]
+  },
+  {
+   "expansion": "right eye",
+   "keywords": [
+    "iop",
+    "visual",
+    "6/",
+    "ophthalmology",
+    "conjunctiva",
+    "intraocular",
+    "glaucoma",
+    "retina"
+   ],
+   "removed_by_blinding": [
+    "eye",
+    "drops",
+    "vision",
+    "cataract"
+   ]
+  },
+  {
+   "expansion": "overdose",
+   "keywords": [
+    "poisoning",
+    "ingestion",
+    "antidote",
+    "toxicity",
+    "ingested",
+    "toxic",
+    "gastric lavage"
+   ],
+   "removed_by_blinding": [
+    "levels",
+    "casualty"
+   ]
+  }
+ ],
+ "BD": [
+  {
+   "expansion": "twice daily",
+   "keywords": [
+    "syp",
+    "food",
+    "dose",
+    "capsule",
+    "per day",
+    "morning and night"
+   ],
+   "removed_by_blinding": [
+    "tab",
+    "mg",
+    "cap",
+    "days"
+   ]
+  },
+  {
+   "expansion": "bile duct",
+   "keywords": [
+    "biliary",
+    "jaundice",
+    "stone",
+    "cholangitis",
+    "choledocholithiasis",
+    "obstructive jaundice",
+    "stent"
+   ],
+   "removed_by_blinding": [
+    "mrcp",
+    "ercp",
+    "dilated",
+    "calculus"
+   ]
+  }
+ ],
+ "TDS": [
+  {
+   "expansion": "three times daily",
+   "keywords": [
+    "syp",
+    "food",
+    "dose",
+    "capsule",
+    "per day",
+    "8 hourly"
+   ],
+   "removed_by_blinding": [
+    "tab",
+    "mg",
+    "cap",
+    "days"
+   ]
+  },
+  {
+   "expansion": "total dissolved solids",
+   "keywords": [
+    "ppm",
+    "drinking",
+    "drinking water",
+    "hardness",
+    "filter"
+   ],
+   "removed_by_blinding": [
+    "water",
+    "purifier",
+    "well"
+   ]
+  }
+ ],
+ "QID": [
+  {
+   "expansion": "four times daily",
+   "keywords": [
+    "dose",
+    "6 hourly",
+    "per day",
+    "capsule"
+   ],
+   "removed_by_blinding": [
+    "drops",
+    "tab",
+    "mg",
+    "mouthwash",
+    "hours"
+   ]
+  },
+  {
+   "expansion": "once daily",
+   "keywords": [
+    "morning",
+    "single",
+    "single dose",
+    "every morning"
+   ],
+   "removed_by_blinding": []
+  },
+  {
+   "expansion": "every other day",
+   "keywords": [
+    "alternate",
+    "alternate days",
+    "second day"
+   ],
+   "removed_by_blinding": []
+  }
+ ],
+ "HS": [
+  {
+   "expansion": "at bedtime",
+   "keywords": [
+    "sleep",
+    "night time",
+    "before sleep"
+   ],
+   "removed_by_blinding": [
+    "tab",
+    "mg",
+    "night",
+    "bedtime"
+   ]
+  },
+  {
+   "expansion": "heart sounds",
+   "keywords": [
+    "auscultation",
+    "gallop",
+    "cardiovascular",
+    "s3"
+   ],
+   "removed_by_blinding": [
+    "s1",
+    "s2",
+    "murmur",
+    "cvs",
+    "heard"
+   ]
+  },
+  {
+   "expansion": "herpes simplex",
+   "keywords": [
+    "viral",
+    "sores",
+    "cold sores",
+    "genital ulcers",
+    "valacyclovir",
+    "viral ulcers"
+   ],
+   "removed_by_blinding": [
+    "vesicles",
+    "acyclovir",
+    "lesions",
+    "lip"
+   ]
+  }
+ ],
+ "SOS": [
+  {
+   "expansion": "if needed",
+   "keywords": [
+    "required",
+    "when required",
+    "only if",
+    "as required"
+   ],
+   "removed_by_blinding": [
+    "tab",
+    "mg",
+    "fever",
+    "pain",
+    "vomiting"
+   ]
+  },
+  {
+   "expansion": "sinusoidal obstruction syndrome",
+   "keywords": [
+    "liver",
+    "veno",
+    "veno-occlusive",
+    "stem cell",
+    "bone marrow transplant",
+    "jaundice"
+   ],
+   "removed_by_blinding": [
+    "transplant",
+    "hepatomegaly",
+    "ascites",
+    "bilirubin"
+   ]
+  }
+ ],
+ "PRN": [
+  {
+   "expansion": "as needed",
+   "keywords": [
+    "when required",
+    "if required",
+    "rescue"
+   ],
+   "removed_by_blinding": [
+    "inhaler",
+    "puffs",
+    "tab",
+    "mg",
+    "breathlessness",
+    "nausea"
+   ]
+  },
+  {
+   "expansion": "every night",
+   "keywords": [
+    "nightly"
+   ],
+   "removed_by_blinding": [
+    "night"
+   ]
+  },
+  {
+   "expansion": "before meals",
+   "keywords": [
+    "empty stomach",
+    "before food"
+   ],
+   "removed_by_blinding": [
+    "meals"
+   ]
+  }
+ ],
+ "AC": [
+  {
+   "expansion": "before meals",
+   "keywords": [
+    "insulin",
+    "before food",
+    "empty stomach",
+    "premeal"
+   ],
+   "removed_by_blinding": [
+    "tab",
+    "mg",
+    "breakfast",
+    "lunch",
+    "dinner",
+    "units"
+   ]
+  },
+  {
+   "expansion": "abdominal circumference",
+   "keywords": [
+    "obesity",
+    "biometry",
+    "waist",
+    "growth scan",
+    "anthropometry"
+   ],
+   "removed_by_blinding": [
+    "fetal",
+    "usg",
+    "weeks",
+    "cm",
+    "bmi",
+    "umbilicus"
+   ]
+  }
+ ],
+ "PC": [
+  {
+   "expansion": "after meals",
+   "keywords": [
+    "food",
+    "after food",
+    "full stomach",
+    "postprandial"
+   ],
+   "removed_by_blinding": [
+    "tab",
+    "mg",
+    "once",
+    "day"
+   ]
+  },
+  {
+   "expansion": "platelet count",
+   "keywords": [
+    "lakh",
+    "cbc",
+    "thrombocytopenia",
+    "bleeding risk",
+    "platelets"
+   ],
+   "removed_by_blinding": [
+    "dengue",
+    "cumm",
+    "transfuse"
+   ]
+  }
+ ],
+ "IM": [
+  {
+   "expansion": "intramuscular",
+   "keywords": [
+    "injection",
+    "deltoid",
+    "gluteal"
+   ],
+   "removed_by_blinding": [
+    "inj",
+    "mg",
+    "stat",
+    "given"
+   ]
+  },
+  {
+   "expansion": "internal medicine",
+   "keywords": [
+    "department",
+    "ward",
+    "opd",
+    "physician",
+    "medicine ward"
+   ],
+   "removed_by_blinding": [
+    "unit",
+    "referred"
+   ]
+  },
+  {
+   "expansion": "infectious mononucleosis",
+   "keywords": [
+    "ebv",
+    "epstein",
+    "lymphadenopathy",
+    "atypical lymphocytes"
+   ],
+   "removed_by_blinding": [
+    "monospot",
+    "sore throat",
+    "splenomegaly",
+    "teenager"
+   ]
+  }
+ ],
+ "SC": [
+  {
+   "expansion": "subcutaneous",
+   "keywords": [
+    "insulin",
+    "abdominal wall",
+    "injection site"
+   ],
+   "removed_by_blinding": [
+    "inj",
+    "units",
+    "heparin",
+    "enoxaparin",
+    "mg"
+   ]
+  },
+  {
+   "expansion": "sickle cell",
+   "keywords": [
+    "anaemia",
+    "vaso-occlusive",
+    "hbs",
+    "haemolysis"
+   ],
+   "removed_by_blinding": [
+    "crisis",
+    "hydroxyurea",
+    "tribal",
+    "painful",
+    "disease"
+   ]
+  }
+ ],
+ "IV": [
+  {
+   "expansion": "intravenous",
+   "keywords": [
+    "fluids",
+    "cannula",
+    "line",
+    "infusion",
+    "drip"
+   ],
+   "removed_by_blinding": [
+    "inj",
+    "mg",
+    "g"
+   ]
+  },
+  {
+   "expansion": "fourth",
+   "keywords": [
+    "stage",
+    "class",
+    "nerve",
+    "cranial nerve"
+   ],
+   "removed_by_blinding": [
+    "grade",
+    "reflux"
+   ]
+  }
+ ],
+ "c/o": [
+  {
+   "expansion": "complaints of",
+   "keywords": [
+    "since",
+    "burning",
+    "presented with",
+    "symptoms"
+   ],
+   "removed_by_blinding": [
+    "fever",
+    "pain",
+    "days",
+    "x"
+   ]
+  },
+  {
+   "expansion": "care of",
+   "keywords": [
+    "brother",
+    "son",
+    "relative",
+    "guardian",
+    "attendant",
+    "postal",
+    "village",
+    "district"
+   ],
+   "removed_by_blinding": [
+    "address",
+    "name",
+    "kolkata"
+   ]
+  }
+ ],
+ "s/o": [
+  {
+   "expansion": "suggestive of",
+   "keywords": [
+    "findings",
+    "cxr",
+    "consistent with",
+    "features",
+    "impression",
+    "radiology"
+   ],
+   "removed_by_blinding": [
+    "usg",
+    "ct",
+    "mri",
+    "x-ray",
+    "rash"
+   ]
+  },
+  {
+   "expansion": "son of",
+   "keywords": [
+    "father",
+    "guardian",
+    "village",
+    "age"
+   ],
+   "removed_by_blinding": [
+    "mr",
+    "late",
+    "yrs",
+    "aged",
+    "resident",
+    "name"
+   ]
+  }
+ ],
+ "NBM": [
+  {
+   "expansion": "nil by mouth",
+   "keywords": [
+    "fasting",
+    "procedure",
+    "pre-operative",
+    "anaesthesia",
+    "no oral intake"
+   ],
+   "removed_by_blinding": [
+    "surgery",
+    "midnight",
+    "keep"
+   ]
+  },
+  {
+   "expansion": "normal bowel movements",
+   "keywords": [
+    "bowel habits",
+    "motions",
+    "constipation"
+   ],
+   "removed_by_blinding": [
+    "bowels",
+    "flatus",
+    "stools",
+    "passing"
+   ]
+  }
+ ],
+ "NVD": [
+  {
+   "expansion": "normal vaginal delivery",
+   "keywords": [
+    "boy",
+    "labour",
+    "delivered",
+    "primigravida",
+    "episiotomy",
+    "newborn"
+   ],
+   "removed_by_blinding": [
+    "baby",
+    "weeks",
+    "g2p2",
+    "kg",
+    "girl"
+   ]
+  },
+  {
+   "expansion": "nausea, vomiting and diarrhoea",
+   "keywords": [
+    "loose",
+    "loose motions",
+    "gastroenteritis",
+    "oral rehydration"
+   ],
+   "removed_by_blinding": [
+    "ors",
+    "zinc",
+    "child",
+    "dehydration"
+   ]
+  }
+ ],
+ "P/A": [
+  {
+   "expansion": "per abdomen",
+   "keywords": [
+    "bowel",
+    "guarding",
+    "rigidity",
+    "bowel sounds",
+    "palpation"
+   ],
+   "removed_by_blinding": [
+    "soft",
+    "tender",
+    "organomegaly"
+   ]
+  },
+  {
+   "expansion": "postero-anterior",
+   "keywords": [
+    "cxr",
+    "radiograph",
+    "projection",
+    "film"
+   ],
+   "removed_by_blinding": [
+    "x-ray",
+    "view",
+    "chest",
+    "cardiomegaly"
+   ]
+  }
+ ],
+ "PV": [
+  {
+   "expansion": "per vaginal",
+   "keywords": [
+    "cervix",
+    "speculum",
+    "fornix",
+    "pelvic examination"
+   ],
+   "removed_by_blinding": [
+    "os",
+    "bleeding",
+    "discharge",
+    "closed"
+   ]
+  },
+  {
+   "expansion": "polycythaemia vera",
+   "keywords": [
+    "haematocrit",
+    "ruxolitinib",
+    "erythrocytosis",
+    "myeloproliferative"
+   ],
+   "removed_by_blinding": [
+    "jak2",
+    "phlebotomy",
+    "hb"
+   ]
+  }
+ ],
+ "PR": [
+  {
+   "expansion": "pulse rate",
+   "keywords": [
+    "vitals",
+    "tachycardia",
+    "beats",
+    "heart rate",
+    "respiratory rate"
+   ],
+   "removed_by_blinding": [
+    "min",
+    "bp",
+    "mmhg"
+   ]
+  },
+  {
+   "expansion": "per rectal",
+   "keywords": [
+    "haemorrhoids",
+    "fissure",
+    "anal",
+    "digital rectal"
+   ],
+   "removed_by_blinding": [
+    "bleeding",
+    "piles",
+    "proctoscopy",
+    "stools"
+   ]
+  },
+  {
+   "expansion": "partial response",
+   "keywords": [
+    "tumour",
+    "oncology",
+    "recist",
+    "shrinkage"
+   ],
+   "removed_by_blinding": [
+    "chemotherapy",
+    "cycles",
+    "pet"
+   ]
+  }
+ ],
+ "DOA": [
+  {
+   "expansion": "date of admission",
+   "keywords": [
+    "date",
+    "/20",
+    "discharge date",
+    "admitted on"
+   ],
+   "removed_by_blinding": [
+    "dod",
+    "admitted"
+   ]
+  },
+  {
+   "expansion": "dead on arrival",
+   "keywords": [
+    "mortuary",
+    "post-mortem",
+    "no signs of life",
+    "lifeless"
+   ],
+   "removed_by_blinding": [
+    "brought",
+    "declared",
+    "no pulse",
+    "emergency"
+   ]
+  }
+ ],
+ "PT": [
+  {
+   "expansion": "physical therapy",
+   "keywords": [
+    "gait",
+    "sessions",
+    "rehab",
+    "stroke",
+    "rehabilitation",
+    "mobilisation",
+    "exercises"
+   ],
+   "removed_by_blinding": [
+    "knee",
+    "strengthening",
+    "physiotherapy"
+   ]
+  },
+  {
+   "expansion": "prothrombin time",
+   "keywords": [
+    "albumin",
+    "anticoagulant",
+    "clotting",
+    "bleeding time"
+   ],
+   "removed_by_blinding": [
+    "inr",
+    "sec",
+    "warfarin",
+    "coagulation",
+    "prolonged"
+   ]
+  }
+ ],
+ "DM": [
+  {
+   "expansion": "diabetes mellitus",
+   "keywords": [
+    "sugar",
+    "insulin",
+    "type 2",
+    "glucose",
+    "glycaemic",
+    "hyperglycaemia",
+    "oral hypoglycaemic",
+    "diabetic"
+   ],
+   "removed_by_blinding": [
+    "metformin",
+    "hba1c"
+   ]
+  },
+  {
+   "expansion": "dermatomyositis",
+   "keywords": [
+    "myositis",
+    "gottron",
+    "creatine kinase",
+    "muscle biopsy"
+   ],
+   "removed_by_blinding": [
+    "heliotrope",
+    "rash",
+    "proximal",
+    "muscle",
+    "ck",
+    "weakness"
+   ]
+  }
+ ],
+ "MI": [
+  {
+   "expansion": "myocardial infarction",
+   "keywords": [
+    "troponin",
+    "st",
+    "chest pain",
+    "stemi",
+    "angioplasty",
+    "thrombolysis",
+    "coronary",
+    "heart attack"
+   ],
+   "removed_by_blinding": [
+    "ptca",
+    "anterior",
+    "wall"
+   ]
+  },
+  {
+   "expansion": "mitral insufficiency",
+   "keywords": [
+    "regurgitant",
+    "leaflet",
+    "pansystolic"
+   ],
+   "removed_by_blinding": [
+    "echo",
+    "valve",
+    "prolapse",
+    "murmur",
+    "regurgitation"
+   ]
+  }
+ ],
+ "MS": [
+  {
+   "expansion": "mitral stenosis",
+   "keywords": [
+    "valvular",
+    "rheumatic fever",
+    "stenotic",
+    "commissurotomy"
+   ],
+   "removed_by_blinding": [
+    "rheumatic",
+    "valvotomy",
+    "valve",
+    "balloon",
+    "heart disease"
+   ]
+  },
+  {
+   "expansion": "multiple sclerosis",
+   "keywords": [
+    "optic",
+    "optic neuritis",
+    "relapsing",
+    "interferon",
+    "neurology"
+   ],
+   "removed_by_blinding": [
+    "mri",
+    "demyelinating",
+    "periventricular",
+    "lesions"
+   ]
+  },
+  {
+   "expansion": "morphine sulphate",
+   "keywords": [
+    "opioid",
+    "analgesia",
+    "narcotic",
+    "cancer pain"
+   ],
+   "removed_by_blinding": [
+    "inj",
+    "mg",
+    "pain",
+    "palliative"
+   ]
+  }
+ ],
+ "RA": [
+  {
+   "expansion": "rheumatoid arthritis",
+   "keywords": [
+    "joints",
+    "stiffness",
+    "synovitis",
+    "joint swelling",
+    "morning stiffness",
+    "dmard"
+   ],
+   "removed_by_blinding": [
+    "methotrexate",
+    "seropositive"
+   ]
+  },
+  {
+   "expansion": "right atrium",
+   "keywords": [
+    "tricuspid",
+    "chamber",
+    "atrial",
+    "cardiac chambers"
+   ],
+   "removed_by_blinding": [
+    "echo",
+    "dilated",
+    "rv",
+    "tr"
+   ]
+  },
+  {
+   "expansion": "room air",
+   "keywords": [
+    "%",
+    "saturation",
+    "oxygen",
+    "oxygen saturation",
+    "without oxygen",
+    "oximetry"
+   ],
+   "removed_by_blinding": [
+    "spo2"
+   ]
+  }
+ ],
+ "PND": [
+  {
+   "expansion": "paroxysmal nocturnal dyspnoea",
+   "keywords": [
+    "failure",
+    "heart failure",
+    "wakes up breathless",
+    "orthopnea",
+    "cardiac failure"
+   ],
+   "removed_by_blinding": [
+    "orthopnoea",
+    "breathlessness",
+    "exertion"
+   ]
+  },
+  {
+   "expansion": "post-nasal drip",
+   "keywords": [
+    "sinusitis",
+    "throat clearing",
+    "nasal",
+    "allergy"
+   ],
+   "removed_by_blinding": [
+    "cough",
+    "rhinitis",
+    "allergic",
+    "throat"
+   ]
+  }
+ ],
+ "CVA": [
+  {
+   "expansion": "cerebrovascular accident",
+   "keywords": [
+    "stroke",
+    "speech",
+    "paralysis",
+    "infarct",
+    "aphasia"
+   ],
+   "removed_by_blinding": [
+    "hemiparesis",
+    "weakness",
+    "ct"
+   ]
+  },
+  {
+   "expansion": "costovertebral angle",
+   "keywords": [
+    "flank",
+    "renal angle",
+    "kidney infection",
+    "punch"
+   ],
+   "removed_by_blinding": [
+    "tenderness",
+    "pyelonephritis",
+    "urine"
+   ]
+  }
+ ],
+ "CA": [
+  {
+   "expansion": "carcinoma",
+   "keywords": [
+    "tumour",
+    "metastasis",
+    "malignancy",
+    "oncology",
+    "metastatic",
+    "neoplasm"
+   ],
+   "removed_by_blinding": [
+    "biopsy",
+    "chemotherapy",
+    "breast"
+   ]
+  },
+  {
+   "expansion": "calcium",
+   "keywords": [
+    "vitamin",
+    "hypocalcaemia",
+    "vitamin d",
+    "tetany",
+    "electrolytes"
+   ],
+   "removed_by_blinding": [
+    "serum",
+    "mg/dl",
+    "supplements"
+   ]
+  },
+  {
+   "expansion": "cardiac arrest",
+   "keywords": [
+    "resuscitation",
+    "defibrillation",
+    "asystole",
+    "code blue"
+   ],
+   "removed_by_blinding": [
+    "rosc",
+    "cpr",
+    "cycles"
+   ]
+  }
+ ],
+ "TB": [
+  {
+   "expansion": "tuberculosis",
+   "keywords": [
+    "afb",
+    "rifampicin",
+    "isoniazid",
+    "dots",
+    "night sweats"
+   ],
+   "removed_by_blinding": [
+    "sputum",
+    "cbnaat",
+    "att",
+    "pulmonary",
+    "cough"
+   ]
+  },
+  {
+   "expansion": "total bilirubin",
+   "keywords": [
+    "jaundice",
+    "liver",
+    "sgpt",
+    "hepatitis"
+   ],
+   "removed_by_blinding": [
+    "lft",
+    "mg/dl",
+    "direct",
+    "icterus"
+   ]
+  }
+ ],
+ "AF": [
+  {
+   "expansion": "atrial fibrillation",
+   "keywords": [
+    "irregular",
+    "palpitations",
+    "irregularly irregular",
+    "rate control"
+   ],
+   "removed_by_blinding": [
+    "ecg",
+    "ventricular",
+    "rate",
+    "anticoagulation"
+   ]
+  },
+  {
+   "expansion": "amniotic fluid",
+   "keywords": [
+    "liquor",
+    "oligohydramnios",
+    "pregnancy"
+   ],
+   "removed_by_blinding": [
+    "afi",
+    "weeks",
+    "usg",
+    "reduced"
+   ]
+  }
+ ],
+ "CS": [
+  {
+   "expansion": "caesarean section",
+   "keywords": [
+    "delivery",
+    "scar",
+    "obstetric"
+   ],
+   "removed_by_blinding": [
+    "previous",
+    "lscs",
+    "weeks"
+   ]
+  },
+  {
+   "expansion": "culture and sensitivity",
+   "keywords": [
+    "report",
+    "sample",
+    "antibiogram",
+    "growth",
+    "organism"
+   ],
+   "removed_by_blinding": [
+    "urine",
+    "sent",
+    "antibiotics"
+   ]
+  }
+ ],
+ "BP": [
+  {
+   "expansion": "blood pressure",
+   "keywords": [
+    "hypertension",
+    "systolic",
+    "diastolic",
+    "antihypertensive"
+   ],
+   "removed_by_blinding": [
+    "mmhg",
+    "telmisartan",
+    "amlodipine"
+   ]
+  },
+  {
+   "expansion": "bullous pemphigoid",
+   "keywords": [
+    "blisters",
+    "dermatology",
+    "immunofluorescence",
+    "pruritus"
+   ],
+   "removed_by_blinding": [
+    "bullae",
+    "skin",
+    "biopsy",
+    "trunk"
+   ]
+  }
+ ],
+ "ROM": [
+  {
+   "expansion": "range of motion",
+   "keywords": [
+    "joint",
+    "stiffness",
+    "flexion",
+    "mobility"
+   ],
+   "removed_by_blinding": [
+    "shoulder",
+    "knee",
+    "restricted",
+    "physiotherapy"
+   ]
+  },
+  {
+   "expansion": "rupture of membranes",
+   "keywords": [
+    "labour",
+    "amniotic",
+    "pprom",
+    "draining liquor"
+   ],
+   "removed_by_blinding": [
+    "leaking",
+    "weeks",
+    "hours",
+    "g1"
+   ]
+  }
+ ],
+ "PID": [
+  {
+   "expansion": "prolapsed intervertebral disc",
+   "keywords": [
+    "sciatica",
+    "lumbar",
+    "disc",
+    "nerve root"
+   ],
+   "removed_by_blinding": [
+    "back",
+    "radiating",
+    "leg",
+    "mri",
+    "l4",
+    "l5"
+   ]
+  },
+  {
+   "expansion": "pelvic inflammatory disease",
+   "keywords": [
+    "salpingitis",
+    "vaginal discharge",
+    "adnexal",
+    "gynaecology"
+   ],
+   "removed_by_blinding": [
+    "lower abdominal",
+    "cervical",
+    "discharge",
+    "tenderness"
+   ]
+  }
+ ],
+ "LA": [
+  {
+   "expansion": "local anaesthesia",
+   "keywords": [
+    "suturing",
+    "anaesthetic",
+    "infiltration",
+    "minor procedure",
+    "sutured"
+   ],
+   "removed_by_blinding": [
+    "excised",
+    "lignocaine",
+    "under",
+    "cyst"
+   ]
+  },
+  {
+   "expansion": "left atrium",
+   "keywords": [
+    "atrial",
+    "enlarged",
+    "cardiac chamber"
+   ],
+   "removed_by_blinding": [
+    "echo",
+    "dilated",
+    "mm",
+    "mitral",
+    "valve"
+   ]
+  }
+ ],
+ "CP": [
+  {
+   "expansion": "chest pain",
+   "keywords": [
+    "angina",
+    "tightness",
+    "retrosternal",
+    "heaviness"
+   ],
+   "removed_by_blinding": [
+    "radiating",
+    "sweating",
+    "arm",
+    "ecg",
+    "hour"
+   ]
+  },
+  {
+   "expansion": "cerebral palsy",
+   "keywords": [
+    "spasticity",
+    "developmental delay",
+    "motor delay"
+   ],
+   "removed_by_blinding": [
+    "child",
+    "spastic",
+    "milestones",
+    "diplegia"
+   ]
+  }
+ ],
+ "HB": [
+  {
+   "expansion": "haemoglobin",
+   "keywords": [
+    "anaemia",
+    "iron",
+    "transfusion",
+    "blood count"
+   ],
+   "removed_by_blinding": [
+    "g/dl",
+    "prbc",
+    "transfused"
+   ]
+  },
+  {
+   "expansion": "heart block",
+   "keywords": [
+    "bradycardia",
+    "av block",
+    "pacing",
+    "conduction"
+   ],
+   "removed_by_blinding": [
+    "ecg",
+    "pacemaker",
+    "complete"
+   ]
+  }
+ ],
+ "PE": [
+  {
+   "expansion": "pulmonary embolism",
+   "keywords": [
+    "dvt",
+    "d-dimer",
+    "thrombus",
+    "embolus"
+   ],
+   "removed_by_blinding": [
+    "ctpa",
+    "anticoagulation"
+   ]
+  },
+  {
+   "expansion": "pleural effusion",
+   "keywords": [
+    "fluid",
+    "thoracocentesis",
+    "pleural",
+    "breath sounds"
+   ],
+   "removed_by_blinding": [
+    "x-ray",
+    "tap",
+    "chest"
+   ]
+  },
+  {
+   "expansion": "physical examination",
+   "keywords": [
+    "clubbing",
+    "lymphadenopathy",
+    "general examination",
+    "vitals",
+    "systemic"
+   ],
+   "removed_by_blinding": [
+    "pallor",
+    "icterus",
+    "oedema"
+   ]
+  }
+ ],
+ "RFT": [
+  {
+   "expansion": "renal function test",
+   "keywords": [
+    "kidney",
+    "serum creatinine",
+    "electrolytes",
+    "nephrology"
+   ],
+   "removed_by_blinding": [
+    "urea",
+    "creatinine",
+    "mg/dl"
+   ]
+  },
+  {
+   "expansion": "respiratory function test",
+   "keywords": [
+    "lung function",
+    "pft",
+    "peak flow",
+    "asthma"
+   ],
+   "removed_by_blinding": [
+    "spirometry",
+    "fev1",
+    "fvc",
+    "obstructive"
+   ]
+  }
+ ],
+ "ARF": [
+  {
+   "expansion": "acute renal failure",
+   "keywords": [
+    "kidney injury",
+    "oliguria",
+    "dialysis",
+    "nephrology"
+   ],
+   "removed_by_blinding": [
+    "creatinine",
+    "dehydration",
+    "urine",
+    "rose"
+   ]
+  },
+  {
+   "expansion": "acute rheumatic fever",
+   "keywords": [
+    "streptococcal",
+    "jones criteria",
+    "aso titre",
+    "penicillin prophylaxis"
+   ],
+   "removed_by_blinding": [
+    "polyarthritis",
+    "carditis",
+    "sore throat",
+    "migratory"
+   ]
+  }
+ ],
+ "TT": [
+  {
+   "expansion": "tetanus toxoid",
+   "keywords": [
+    "injury",
+    "vaccine",
+    "booster"
+   ],
+   "removed_by_blinding": [
+    "inj",
+    "wound",
+    "ml",
+    "im"
+   ]
+  },
+  {
+   "expansion": "thrombin time",
+   "keywords": [
+    "fibrinogen",
+    "clotting",
+    "bleeding profile"
+   ],
+   "removed_by_blinding": [
+    "coagulation",
+    "heparin",
+    "prolonged"
+   ]
+  }
+ ]
+}

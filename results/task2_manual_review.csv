@@ -1,0 +1,627 @@
+system,id,input,english,bengali,auto_status,auto_problems,human_hallucination(y/n),human_omission(y/n),human_easy_to_read(1-5),human_notes
+base,N01,"Dx: Community acquired pneumonia. Rx on discharge: Tab. Cefuroxime 500 mg BD x 5 days, Tab. Paracetamol 650 mg SOS for fever, Syp. Ambroxol 10 ml TDS x 5 days. Plenty of oral fluids. r/v in OPD after 1 wk with CXR. Return immediately if fever > 102°F or breathlessness increases.","- Take Cefuroxime 500 mg twice a day for 5 days.
+- Take Paracetamol 650 mg as needed for fever.
+- Take Ambroxol 10 ml three times a day for 5 days.
+- Drink plenty of water.
+- Go to the OPD (hospital) in 1 week for a chest X-ray.
+- Come back right away if your fever is higher than 102°F or your breathing gets worse.",,PASSED automatic checks - clinician to approve,{},,,,
+base,N02,"k/c/o DM2, HTN. Discharge meds: T. Metformin 500 mg BD after food, T. Glimepiride 1 mg OD before breakfast, T. Telmisartan 40 mg OD. Check RBS twice a week and keep a record. Diabetic diet. r/v 2 wks with FBS, PPBS. If sweating, shaking or confusion, take 3 tsp sugar and come to casualty.","- Take T. Metformin 500 mg twice a day with food. - Take T. Glimepiride 1 mg once a day before breakfast. - Take T. Telmisartan 40 mg once a day. - Check your blood sugar levels twice a week and keep a record. - Follow a diabetic diet. - Come back in 2 weeks for a fasting blood sugar test and a postprandial blood sugar test. - If you sweat, shake, or feel confused, take 3 teaspoons of sugar and go to the emergency room.",,PASSED automatic checks - clinician to approve,{},,,,
+base,N03,"Dengue fever, PC on discharge 1,12,000/cumm. Adv: T. Paracetamol 650 mg SOS (max 4 tabs/day), ORS 2 L/day, avoid painkillers like ibuprofen or aspirin. Repeat CBC after 2 days. Return immediately if bleeding gums, black stools, severe abdominal pain or persistent vomiting.","- Take Dengue Fever medicine once a day, 1,12,000 times a day.
+- Take paracetamol 650 mg as needed (if you feel bad).
+- Drink 2 liters of ORS water every day.
+- Don't take painkillers like ibuprofen or aspirin.
+- Get a blood test done after 2 days.
+- Come back right away if you have bleeding gums, black stools, severe stomach pain, or keep throwing up.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""4""], ""missing_key_facts"": [""4"", ""vomit""]}",,,,
+base,N04,"Acute pyelonephritis. T. Nitrofurantoin 100 mg BD x 7 days, T. Paracetamol 500 mg SOS. Drink 3 L water/day. Urine C/S report to be reviewed in OPD on 10/12. Return if fever > 101°F, vomiting or unable to pass urine.","- Take T. Nitrofurantoin 100 mg twice a day (BD) for 7 days.
+- Take T. Paracetamol 500 mg as needed (SOS).
+- Drink at least 3 liters of water a day.
+- Ask your doctor about a urine test report in the OPD on December 10th.
+- Come back if you have a fever higher than 101°F, are vomiting, or can't pass urine.",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""12""]}",,,,
+base,N05,"Lap appendicectomy done on 02/12. Keep dressing dry, dressing change on alternate days at nearby clinic. T. Cefixime 200 mg BD x 5 days, T. Aceclofenac + Paracetamol 1 tab BD PC x 5 days, Cap. Pantoprazole 40 mg OD AC. Suture removal on POD 7-10. Avoid lifting heavy weights for 4 wks. Return if wound discharge, redness or fever.","- Keep the dressing dry. Change it every other day at the nearby clinic.
+- Take T. Cefixime 200 mg twice a day for 5 days.
+- Take T. Aceclofenac + Paracetamol once a day before bedtime for 5 days.
+- Take Cap. Pantoprazole 40 mg once a day after meals for 1 day.
+- The stitches will be removed on POD 7-10.
+- Don't lift heavy things for 4 weeks.
+- Come back if there's any discharge, redness, or fever from the wound.",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""02"", ""12""]}",,,,
+base,N06,"Acute exacerbation of bronchial asthma. Inh. Budesonide + Formoterol 200/6 mcg 2 puffs BD with spacer, rinse mouth after use. Inh. Salbutamol 100 mcg 2 puffs PRN for breathlessness. T. Prednisolone 40 mg OD x 5 days after breakfast. Avoid dust and smoke. Return if salbutamol is needed more often than every 4 hrs or lips turn blue.","- Take Budesonide + Formoterol 2 puffs twice a day (BD) using a spacer. Rinse your mouth after using it.
+- Take Salbutamol 2 puffs once a day (PRN) if you feel short of breath.
+- Take Prednisolone 40 mg once a day (OD) for 5 days after breakfast.
+- Avoid dust and smoke.
+- Come back if you need to take Salbutamol more often than every 4 hours or your lips turn blue.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""100"", ""200"", ""6""], ""missing_key_facts"": [""budesonide + 200"", ""salbutamol + 100""]}",,,,
+base,N07,"Old CVA, HTN. T. Aspirin 75 mg OD after lunch, T. Atorvastatin 40 mg HS, T. Amlodipine 5 mg OD. Continue physiotherapy daily. BP check weekly. Come immediately if new weakness, slurred speech or facial deviation.","- Take 75 mg of aspirin after lunch every day.
+- Take 40 mg of atorvastatin at night every week.
+- Take 5 mg of amlodipine after lunch every day.
+- Do physiotherapy exercises every day.
+- Check your blood pressure once a week.
+- Call right away if you have new weakness, slurred speech, or a funny look on one side of your face.",,PASSED automatic checks - clinician to approve,{},,,,
+base,N08,"HFrEF, EF 30%. T. Furosemide 40 mg OD morning, T. Spironolactone 25 mg OD, T. Metoprolol succinate 25 mg OD, T. Ramipril 2.5 mg OD. Fluid restriction 1.5 L/day, salt < 5 g/day. Weigh daily; if weight gain > 2 kg in 3 days, contact hospital. r/v cardiology OPD 2 wks.","- Take furosemide 40 mg every day in the morning. - Take spironolactone 25 mg every day in the morning. - Take metoprolol succinate 25 mg every day in the morning. - Take ramipril 2.5 mg every day in the morning. - Limit your fluid intake to 1.5 liters a day. - Keep your salt intake below 5 grams a day. - Weigh yourself every day. - If you gain more than 2 kilograms in three days, call the hospital. - See a doctor at the cardiology outpatient department in two weeks.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""3"", ""30""], ""missing_key_facts"": [""2 kg|2kg""]}",,,,
+base,N09,"Pulmonary TB, CBNAAT positive, rifampicin sensitive. ATT (4FDC) 3 tabs OD on empty stomach daily x 2 months under NTEP, then review. T. Pyridoxine 10 mg OD. Urine may turn orange-red, this is expected. Do not stop ATT on your own. Return if yellow eyes, vomiting or joint pain.","- Take 3 tablets of ATT (4FDC) three times a day on an empty stomach for two months. Then see a doctor again.
+- Take 10 mg of T. Pyridoxine once a day.
+- Your urine might turn orange-red, which is normal.
+- Don't stop taking ATT without talking to your doctor first.
+- Come back if you have yellow eyes, vomiting, or joint pain.",,"FLAGGED - clinician must check: missing_numbers, missing_drugs, missing_key_facts","{""missing_numbers"": [""2""], ""missing_drugs"": [""rifampicin""], ""missing_key_facts"": [""2 month""]}",,,,
+base,N10,"3 yr old, acute gastroenteritis with some dehydration. ORS 100 ml after each loose stool, Syp. Zinc 20 mg OD x 14 days, continue breastfeeding and normal diet. Return if blood in stools, not passing urine for 6 hrs, very drowsy or unable to drink.","- Give ORS (Oral Rehydration Solution) 100 ml after each loose stool.
+- Take zinc 20 mg once a day for 14 days.
+- Keep breastfeeding and eat normally.
+- Come back if there's blood in the stools.
+- Don't pass urine for more than 6 hours.
+- Be very sleepy or can't drink.
+- If you're still sick after 7 days, see a doctor.",,"FLAGGED - clinician must check: missing_numbers, added_numbers","{""missing_numbers"": [""3""], ""added_numbers"": [""7""]}",,,,
+base,N11,"NVD on 28/11, baby boy 3.1 kg. T. Ferrous sulphate + Folic acid 1 tab OD x 3 months, T. Calcium 500 mg BD x 3 months. Exclusive breastfeeding. Return if heavy bleeding (soaking more than 1 pad/hr), fever, foul smelling discharge or headache with blurred vision.","- Bring your baby back on November 28th.
+- Your baby weighs 3.1 kg.
+- Take ferrous sulfate and folic acid tablets once a day for three months.
+- Take calcium tablets twice a day for three months.
+- Breastfeed only.
+- Come back if you have heavy bleeding (using more than one pad an hour), fever, bad-smelling discharge, or a headache with blurry vision.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""1"", ""11"", ""3"", ""500""], ""missing_key_facts"": [""calcium + 500""]}",,,,
+base,N12,"DVT left leg. T. Warfarin 3 mg OD at 6 pm. INR check on 08/12, target 2-3. Do not take painkillers without asking a doctor. Return if blood in urine, black stools or bleeding gums.","- Take warfarin (a special pill) 3 times a day at 6 pm.
+- Check your INR level (a blood test) on August 12th.
+- Your target INR should be between 2 and 3.
+- Don't take painkillers without talking to a doctor first.
+- If you see blood in your urine, black stools, or bleeding gums, come back to the hospital.",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""08""]}",,,,
+base,N13,"COPD exacerbation. Inh. Tiotropium 18 mcg OD, Inh. Salbutamol 2 puffs SOS, T. Azithromycin 500 mg OD x 3 days. Home O2 1-2 L/min to keep SpO2 88-92%. Stop smoking. Return if drowsy or SpO2 < 88%.","- Take tiotropium 18 mcg once a day (OD) by mouth.
+- Take salbutamol 2 puffs as needed (SOS).
+- Take azithromycin 500 mg three times a day (x 3 days).
+- Use home oxygen at 1-2 liters per minute to keep your oxygen level (SpO2) between 88-92%.
+- Stop smoking.
+- Come back if you feel drowsy or your oxygen level drops below 88%.",,PASSED automatic checks - clinician to approve,{},,,,
+base,N14,"CKD stage 4. T. Sodium bicarbonate 500 mg TDS, T. Calcium acetate 667 mg TDS with meals, Inj. Erythropoietin 4000 IU SC once weekly. Low potassium diet, fluid 1 L/day. RFT and Hb after 2 wks. Return if breathless, swelling or reduced urine.","- Take sodium bicarbonate 500 mg three times a day with food. - Take calcium acetate 667 mg three times a day with food. - Get 4000 IU of erythropoietin under the skin once a week. - Eat a low-potassium diet. - Drink 1 liter of fluids a day. - Have a blood test and hemoglobin level check after two weeks. - Come back if you feel breathless, have swelling, or have less urine.",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""2"", ""4""]}",,,,
+base,N15,"Closed fracture distal radius right, below-elbow POP cast applied. Keep hand elevated. Move fingers every hour. T. Paracetamol 650 mg TDS x 5 days. Cast check after 1 wk, X-ray at 3 wks. Return immediately if fingers become blue, numb or cast feels very tight.","- Keep your hand up high. Move your fingers every hour.
+- Take T. Paracetamol three times a day for five days.
+- Check the cast after a week. Get an X-ray at three weeks.
+- Come back right away if your fingers turn blue, feel numb, or the cast feels too tight.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""1"", ""3"", ""5"", ""650""], ""missing_key_facts"": [""paracetamol + 650"", ""3""]}",,,,
+base,N16,"P. vivax malaria. T. Chloroquine total 1500 mg over 3 days (600 mg, 600 mg, 300 mg). T. Primaquine 15 mg OD x 14 days after food (G6PD normal). Return if dark urine, yellow eyes or fever persists > 3 days.","- Take 600 mg of T. Chloroquine three times a day for 3 days.
+- Take 15 mg of T. Primaquine once a day for 14 days after eating.
+- If you have dark urine, yellow eyes, or fever that lasts more than 3 days, come back to the hospital.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""1500"", ""300""], ""missing_key_facts"": [""chloroquine + 1500"", ""300""]}",,,,
+base,N17,"Hypothyroidism. T. Levothyroxine 50 mcg OD on empty stomach, 30 min before breakfast. TSH after 6 wks. Do not take with calcium or iron tablets within 4 hrs.","- Take your medicine called levothyroxine (50 mcg) once a day at bedtime. It should be taken 30 minutes before your first meal of the day.
+- After 6 weeks, check your thyroid-stimulating hormone (TSH) level.
+- Do not take this medicine with calcium or iron tablets within 4 hours.",,FLAGGED - clinician must check: missing_key_facts,"{""missing_key_facts"": [""empty""]}",,,,
+base,N18,"First episode of GTCS. T. Levetiracetam 500 mg BD. No driving, swimming or working at heights until review. r/v neurology OPD 4 wks with EEG. If a seizure lasts > 5 min, take to nearest hospital.","- Take 500 mg of T. Levetiracetam twice a day.
+- Don't drive, swim, or work at heights until you see a doctor again.
+- Come back to the hospital in 4 weeks for an EEG.
+- If a seizure lasts longer than 5 minutes, go to the nearest hospital right away.",,PASSED automatic checks - clinician to approve,{},,,,
+base,N19,"Inferior wall MI, PTCA to RCA done. T. Aspirin 75 mg OD, T. Ticagrelor 90 mg BD (do NOT stop for 12 months), T. Atorvastatin 80 mg HS, T. Metoprolol 25 mg BD. Cardiac rehab. Return if chest pain > 15 min, sweating or breathlessness.","- Take 75 mg of aspirin once a day.
+- Take 90 mg of ticagrelor twice a day (don't stop for 12 months).
+- Take 80 mg of atorvastatin once a day.
+- Take 25 mg of metoprolol twice a day.
+- Go to cardiac rehab.
+- Come back if you have chest pain for more than 15 minutes, sweat, or feel short of breath.",,PASSED automatic checks - clinician to approve,{},,,,
+base,N20,"Cellulitis right leg. T. Amoxicillin-clavulanate 625 mg TDS x 7 days, T. Paracetamol 650 mg SOS. Keep leg elevated. Mark edge of redness daily. r/v in 3 days. Return if redness spreads beyond the mark or fever > 101°F.","- Take amoxicillin-clavulanate 625 mg three times a day for seven days.
+- Take paracetamol 650 mg as needed.
+- Keep your leg raised.
+- Mark the edge of the redness daily.
+- Return in three days if the redness spreads or you have a fever higher than 101°F.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""3"", ""7""], ""missing_key_facts"": [""3""]}",,,,
+base,N21,"Acute viral hepatitis A. TB 6.8 mg/dL on discharge. Rest, normal diet, avoid alcohol and paracetamol. LFT after 1 wk. Return if confusion, excessive sleepiness, vomiting or bleeding.","- For acute viral hepatitis A, you should be discharged with a TB level of 6.8 mg/dL. Rest and eat normally. Avoid alcohol and paracetamol.
+- Get your liver function tests (LFTs) done after a week.
+- Come back if you have confusion, excessive sleepiness, vomiting, or bleeding.",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""1""]}",,,,
+base,N22,"Gestational HTN, 32 wks. T. Labetalol 100 mg TDS, T. Aspirin 75 mg HS. Count foetal movements daily (at least 10 in 12 hrs). BP check twice weekly. Return immediately if headache, blurred vision, upper abdominal pain or reduced foetal movements.","- Take T. Labetalol 100 mg three times a day.
+- Take T. Aspirin 75 mg once a day before bedtime.
+- Count your baby's movements at least 10 times in 12 hours every day.
+- Check your blood pressure twice a week.
+- If you have a headache, blurry vision, upper stomach pain, or fewer baby movements than usual, call right away.",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""32""]}",,,,
+base,N23,"T1DM. Inj. Insulin glargine 18 units SC HS, Inj. Insulin aspart 6 units SC AC breakfast, lunch and dinner. Check CBG 4 times a day. If CBG < 70 mg/dL, take 15 g glucose and recheck in 15 min.","- Take 18 units of insulin glargine under the skin (SC) once a day (HS). 
+- Take 6 units of insulin aspart under the skin (SC) at breakfast, lunch, and dinner. 
+- Check your blood sugar level (CBG) 4 times a day. 
+- If your blood sugar level is less than 70 mg/dL, take 15 grams of glucose and check again in 15 minutes.",,PASSED automatic checks - clinician to approve,{},,,,
+base,N24,"5 yr old, acute otitis media. Syp. Amoxicillin 250 mg/5 ml, 7.5 ml TDS x 7 days. Syp. Paracetamol 250 mg/5 ml, 5 ml SOS for fever (min 6 hrs gap). Keep ear dry. Return if ear discharge, swelling behind the ear or high fever.","- Give your child amoxicillin 250 mg/5 ml three times a day for 7 days. If they have a fever, give paracetamol 250 mg/5 ml five times a day until their fever goes down. Keep the ear dry. Come back if there's ear discharge, swelling behind the ear, or a high fever.",,"FLAGGED - clinician must check: missing_numbers, missing_key_facts","{""missing_numbers"": [""6"", ""7.5""], ""missing_key_facts"": [""amoxicillin + 7.5"", ""6""]}",,,,
+base,N25,"Acute gout. T. Colchicine 0.5 mg BD x 7 days, T. Etoricoxib 90 mg OD PC x 5 days. T. Febuxostat 40 mg OD to start after 2 wks as advised in OPD. Drink 2-3 L water daily, avoid alcohol and red meat. r/v 2 wks with serum uric acid.","- Take 0.5 mg of colchicine twice a day for 7 days.
+- Take 90 mg of etoricoxib once a day in the evening for 5 days.
+- Start taking 40 mg of febuxostat once a day after 2 weeks, as advised by your doctor.
+- Drink at least 2-3 liters of water every day.
+- Avoid alcohol and red meat.
+- Come back to see us in 2 weeks if your uric acid level is high.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N01,"Dx: Community acquired pneumonia. Rx on discharge: Tab. Cefuroxime 500 mg BD x 5 days, Tab. Paracetamol 650 mg SOS for fever, Syp. Ambroxol 10 ml TDS x 5 days. Plenty of oral fluids. r/v in OPD after 1 wk with CXR. Return immediately if fever > 102°F or breathlessness increases.","- Dx: Community acquired pneumonia
+- Take Cefuroxime 500 mg twice a day for 5 days
+- Take Paracetamol 650 mg only if you have a fever
+- Take Ambroxol 10 ml three times a day for 5 days
+- Drink plenty of water and other fluids
+- Go to the doctor's office for a check-up in 1 week with an X-ray
+- Come back right away if your fever goes above 102°F or if you feel more breathless",,PASSED automatic checks - clinician to approve,{},,,,
+big,N02,"k/c/o DM2, HTN. Discharge meds: T. Metformin 500 mg BD after food, T. Glimepiride 1 mg OD before breakfast, T. Telmisartan 40 mg OD. Check RBS twice a week and keep a record. Diabetic diet. r/v 2 wks with FBS, PPBS. If sweating, shaking or confusion, take 3 tsp sugar and come to casualty.","- You have diabetes (DM2) and high blood pressure (HTN).
+- Take Metformin 500 mg twice a day after meals.
+- Take Glimepiride 1 mg once a day before breakfast.
+- Take Telmisartan 40 mg once a day.
+- Check your blood sugar (RBS) twice a week and write it down.
+- Follow a diabetic diet.
+- Come back to the doctor in 2 weeks with your fasting blood sugar (FBS) and postprandial blood sugar (PPBS).
+- If you feel sweaty, shaky, or confused, eat 3 teaspoons of sugar and go to the emergency room.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N03,"Dengue fever, PC on discharge 1,12,000/cumm. Adv: T. Paracetamol 650 mg SOS (max 4 tabs/day), ORS 2 L/day, avoid painkillers like ibuprofen or aspirin. Repeat CBC after 2 days. Return immediately if bleeding gums, black stools, severe abdominal pain or persistent vomiting.","- You have dengue fever
+- Take PC 1,12,000/cumm on discharge
+- Take T. Paracetamol 650 mg if you have pain (but no more than 4 tablets in a day)
+- Drink 2 liters of ORS (oral rehydration solution) every day
+- Do not take painkillers like ibuprofen or aspirin
+- Have another blood test in 2 days
+- Come back right away if you have bleeding gums, black stools, very bad stomach pain, or keep throwing up",,FLAGGED - clinician must check: missing_key_facts,"{""missing_key_facts"": [""vomit""]}",,,,
+big,N04,"Acute pyelonephritis. T. Nitrofurantoin 100 mg BD x 7 days, T. Paracetamol 500 mg SOS. Drink 3 L water/day. Urine C/S report to be reviewed in OPD on 10/12. Return if fever > 101°F, vomiting or unable to pass urine.","- You have acute pyelonephritis.
+- Take nitrofurantoin 100 mg twice a day (BD) for 7 days.
+- Take paracetamol 500 mg only if you have pain (SOS).
+- Drink at least 3 liters of water every day.
+- Go to the doctor's office to review your urine test results on 10/12.
+- Come back if you have a fever over 101°F, vomiting, or cannot pass urine.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N05,"Lap appendicectomy done on 02/12. Keep dressing dry, dressing change on alternate days at nearby clinic. T. Cefixime 200 mg BD x 5 days, T. Aceclofenac + Paracetamol 1 tab BD PC x 5 days, Cap. Pantoprazole 40 mg OD AC. Suture removal on POD 7-10. Avoid lifting heavy weights for 4 wks. Return if wound discharge, redness or fever.","- Your appendix was removed on February 12.
+- Keep the bandage dry.
+- Go to the nearby clinic to change the bandage every other day.
+- Take Cefixime 200 mg twice a day for 5 days.
+- Take Aceclofenac + Paracetamol 1 tablet twice a day after meals for 5 days.
+- Take Pantoprazole 40 mg once a day before meals.
+- The stitches will be removed between days 7 and 10 after surgery.
+- Don't lift heavy things for 4 weeks.
+- Come back if you see any discharge from the wound, redness, or a fever.",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""02""]}",,,,
+big,N06,"Acute exacerbation of bronchial asthma. Inh. Budesonide + Formoterol 200/6 mcg 2 puffs BD with spacer, rinse mouth after use. Inh. Salbutamol 100 mcg 2 puffs PRN for breathlessness. T. Prednisolone 40 mg OD x 5 days after breakfast. Avoid dust and smoke. Return if salbutamol is needed more often than every 4 hrs or lips turn blue.","- Acute exacerbation of bronchial asthma
+- Inhale Budesonide + Formoterol 200/6 mcg 2 puffs twice daily (BD) with a spacer. Rinse your mouth after using it.
+- Inhale Salbutamol 100 mcg 2 puffs as needed (PRN) for breathlessness.
+- Take Prednisolone 40 mg once daily (OD) for 5 days after breakfast.
+- Stay away from dust and smoke.
+- Come back if you need to use Salbutamol more often than every 4 hours or if your lips turn blue.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N07,"Old CVA, HTN. T. Aspirin 75 mg OD after lunch, T. Atorvastatin 40 mg HS, T. Amlodipine 5 mg OD. Continue physiotherapy daily. BP check weekly. Come immediately if new weakness, slurred speech or facial deviation.","- Take Aspirin 75 mg every day after lunch
+- Take Atorvastatin 40 mg every night before bed
+- Take Amlodipine 5 mg every day after waking up
+- Keep doing your physical therapy every day
+- Check your blood pressure once a week
+- If you feel weak, have trouble talking, or your face looks different, go to the hospital right away",,PASSED automatic checks - clinician to approve,{},,,,
+big,N08,"HFrEF, EF 30%. T. Furosemide 40 mg OD morning, T. Spironolactone 25 mg OD, T. Metoprolol succinate 25 mg OD, T. Ramipril 2.5 mg OD. Fluid restriction 1.5 L/day, salt < 5 g/day. Weigh daily; if weight gain > 2 kg in 3 days, contact hospital. r/v cardiology OPD 2 wks.","- Your heart function is low (HFrEF) and your heart pumps at 30% efficiency (EF 30%).
+- Take furosemide 40 mg every day in the morning.
+- Take spironolactone 25 mg every day in the morning.
+- Take metoprolol succinate 25 mg every day in the morning.
+- Take ramipril 2.5 mg every day in the morning.
+- Drink no more than 1.5 liters of fluid each day.
+- Eat less than 5 grams of salt each day.
+- Weigh yourself every day.
+- If you gain more than 2 kilograms in 3 days, call the hospital.
+- Go to the cardiology clinic in 2 weeks.",,FLAGGED - clinician must check: missing_key_facts,"{""missing_key_facts"": [""2 kg|2kg""]}",,,,
+big,N09,"Pulmonary TB, CBNAAT positive, rifampicin sensitive. ATT (4FDC) 3 tabs OD on empty stomach daily x 2 months under NTEP, then review. T. Pyridoxine 10 mg OD. Urine may turn orange-red, this is expected. Do not stop ATT on your own. Return if yellow eyes, vomiting or joint pain.","- You have pulmonary TB, which tested positive with CBNAAT and is sensitive to rifampicin.
+- You will take ATT (4FDC) 3 tablets every day on an empty stomach.
+- Take these for 2 months under NTEP.
+- Then we will check back.
+- Also, take T. Pyridoxine 10 mg every day.
+- Your urine might turn orange-red. This is normal.
+- Do not stop taking ATT by yourself.
+- Come back if you have yellow eyes, vomiting, or joint pain.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N10,"3 yr old, acute gastroenteritis with some dehydration. ORS 100 ml after each loose stool, Syp. Zinc 20 mg OD x 14 days, continue breastfeeding and normal diet. Return if blood in stools, not passing urine for 6 hrs, very drowsy or unable to drink.","- Give ORS (oral rehydration solution) 100 ml after each loose bowel movement
+- Give Syp. Zinc 20 mg once a day for 14 days
+- Keep breastfeeding and give normal food
+- If there is blood in the poop, come back
+- If no pee for 6 hours, come back
+- If very sleepy or can't drink, come back",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""3""]}",,,,
+big,N11,"NVD on 28/11, baby boy 3.1 kg. T. Ferrous sulphate + Folic acid 1 tab OD x 3 months, T. Calcium 500 mg BD x 3 months. Exclusive breastfeeding. Return if heavy bleeding (soaking more than 1 pad/hr), fever, foul smelling discharge or headache with blurred vision.","- Had no vomiting today (NVD on 28/11)
+- Baby boy weighs 3.1 kg
+- Take ferrous sulphate and folic acid 1 tablet once a day (OD) for 3 months
+- Take calcium 500 mg twice a day (BD) for 3 months
+- Only feed baby breast milk
+- Come back if you have heavy bleeding (soak more than 1 pad per hour), fever, bad-smelling discharge, or a headache with blurred vision",,PASSED automatic checks - clinician to approve,{},,,,
+big,N12,"DVT left leg. T. Warfarin 3 mg OD at 6 pm. INR check on 08/12, target 2-3. Do not take painkillers without asking a doctor. Return if blood in urine, black stools or bleeding gums.","- DVT in your left leg
+- Take Warfarin 3 mg once a day at 6 pm
+- Get your INR checked on 08/12, aim for 2-3
+- Do not take any painkillers without asking a doctor first
+- Come back if you see blood in your pee, dark poop, or bleeding from your gums",,PASSED automatic checks - clinician to approve,{},,,,
+big,N13,"COPD exacerbation. Inh. Tiotropium 18 mcg OD, Inh. Salbutamol 2 puffs SOS, T. Azithromycin 500 mg OD x 3 days. Home O2 1-2 L/min to keep SpO2 88-92%. Stop smoking. Return if drowsy or SpO2 < 88%.","- COPD exacerbation
+- Breathe in Tiotropium 18 mcg once a day (OD)
+- Breathe in Salbutamol 2 puffs as needed (SOS)
+- Take Azithromycin 500 mg once a day (OD) for 3 days
+- At home, use oxygen at 1-2 liters per minute to keep your SpO2 between 88% and 92%
+- Stop smoking
+- Come back if you feel very sleepy or your SpO2 goes below 88%",,PASSED automatic checks - clinician to approve,{},,,,
+big,N14,"CKD stage 4. T. Sodium bicarbonate 500 mg TDS, T. Calcium acetate 667 mg TDS with meals, Inj. Erythropoietin 4000 IU SC once weekly. Low potassium diet, fluid 1 L/day. RFT and Hb after 2 wks. Return if breathless, swelling or reduced urine.","- CKD stage 4
+- Take sodium bicarbonate 500 mg three times a day (TDS)
+- Take calcium acetate 667 mg three times a day (TDS) with meals
+- Get injection of erythropoietin 4000 IU subcutaneous (SC) once a week
+- Follow a low potassium diet
+- Drink 1 liter of fluid per day
+- Have your blood test and hemoglobin checked after 2 weeks
+- Come back if you feel breathless, have swelling, or your urine output decreases",,PASSED automatic checks - clinician to approve,{},,,,
+big,N15,"Closed fracture distal radius right, below-elbow POP cast applied. Keep hand elevated. Move fingers every hour. T. Paracetamol 650 mg TDS x 5 days. Cast check after 1 wk, X-ray at 3 wks. Return immediately if fingers become blue, numb or cast feels very tight.","- Your arm has a broken bone in your wrist, and you have a cast on it.
+- Keep your hand up high to help it heal.
+- Move your fingers every hour to keep them working.
+- Take 650 mg of Paracetamol three times a day for 5 days.
+- Come back to the hospital to check the cast in 1 week.
+- Get an X-ray in 3 weeks.
+- If your fingers turn blue, feel numb, or the cast feels very tight, come back to the hospital right away.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N16,"P. vivax malaria. T. Chloroquine total 1500 mg over 3 days (600 mg, 600 mg, 300 mg). T. Primaquine 15 mg OD x 14 days after food (G6PD normal). Return if dark urine, yellow eyes or fever persists > 3 days.","- You have P. vivax malaria.
+- Take Chloroquine: 600 mg on day 1, 600 mg on day 2, 300 mg on day 3.
+- Take Primaquine: 15 mg every day for 14 days after eating food (if G6PD is normal).
+- If you have dark urine, yellow eyes, or fever that lasts more than 3 days, come back.",,"FLAGGED - clinician must check: missing_numbers, added_numbers, missing_key_facts","{""missing_numbers"": [""1500""], ""added_numbers"": [""1"", ""2""], ""missing_key_facts"": [""chloroquine + 1500""]}",,,,
+big,N17,"Hypothyroidism. T. Levothyroxine 50 mcg OD on empty stomach, 30 min before breakfast. TSH after 6 wks. Do not take with calcium or iron tablets within 4 hrs.","- Take Levothyroxine 50 mcg every day (OD) on an empty stomach
+- Take it at least 30 minutes before breakfast
+- Get your TSH level checked after 6 weeks
+- Do not take Levothyroxine with calcium or iron tablets within 4 hours",,PASSED automatic checks - clinician to approve,{},,,,
+big,N18,"First episode of GTCS. T. Levetiracetam 500 mg BD. No driving, swimming or working at heights until review. r/v neurology OPD 4 wks with EEG. If a seizure lasts > 5 min, take to nearest hospital.","- You have had a first episode of GTCS (Generalized Tonic-Clonic Seizure).
+- Take Levetiracetam 500 mg twice a day (BD).
+- Do not drive, swim, or work at heights until your next visit.
+- Go to the neurology clinic for an appointment in 4 weeks. Bring results of your EEG test.
+- If you have a seizure that lasts more than 5 minutes, take you to the nearest hospital right away.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N19,"Inferior wall MI, PTCA to RCA done. T. Aspirin 75 mg OD, T. Ticagrelor 90 mg BD (do NOT stop for 12 months), T. Atorvastatin 80 mg HS, T. Metoprolol 25 mg BD. Cardiac rehab. Return if chest pain > 15 min, sweating or breathlessness.","- Had a heart attack in the inferior wall area
+- Had a procedure called PTCA on the RCA artery
+- Take Aspirin 75 mg every day (OD)
+- Take Ticagrelor 90 mg twice a day (BD) for 12 months
+- Take Atorvastatin 80 mg at bedtime (HS)
+- Take Metoprolol 25 mg twice a day (BD)
+- Go to cardiac rehabilitation
+- Come back if you have chest pain lasting more than 15 minutes, sweating, or trouble breathing",,PASSED automatic checks - clinician to approve,{},,,,
+big,N20,"Cellulitis right leg. T. Amoxicillin-clavulanate 625 mg TDS x 7 days, T. Paracetamol 650 mg SOS. Keep leg elevated. Mark edge of redness daily. r/v in 3 days. Return if redness spreads beyond the mark or fever > 101°F.","- You have cellulitis on your right leg.
+- Take Amoxicillin-clavulanate 625 mg three times a day for 7 days.
+- Take Paracetamol 650 mg only if you have pain.
+- Keep your leg raised.
+- Measure the edge of the red area every day.
+- Come back to the doctor in 3 days.
+- If the redness spreads beyond the marked area or if you have a fever over 101°F, come back right away.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N21,"Acute viral hepatitis A. TB 6.8 mg/dL on discharge. Rest, normal diet, avoid alcohol and paracetamol. LFT after 1 wk. Return if confusion, excessive sleepiness, vomiting or bleeding.","- You have acute viral hepatitis A.
+- Your TB level is 6.8 mg/dL.
+- Rest and eat normally.
+- Don't drink alcohol or take paracetamol.
+- Get your liver function test (LFT) checked in 1 week.
+- Come back if you feel confused, very sleepy, throw up, or have bleeding.",,PASSED automatic checks - clinician to approve,{},,,,
+big,N22,"Gestational HTN, 32 wks. T. Labetalol 100 mg TDS, T. Aspirin 75 mg HS. Count foetal movements daily (at least 10 in 12 hrs). BP check twice weekly. Return immediately if headache, blurred vision, upper abdominal pain or reduced foetal movements.","- Take Labetalol 100 mg three times a day (TDS)
+- Take Aspirin 75 mg at bedtime (HS)
+- Count your baby's movements every day (at least 10 in 12 hours)
+- Check your blood pressure twice a week
+- Call right away if you have a headache, blurry vision, pain in your upper tummy, or fewer baby movements than usual",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""32""]}",,,,
+big,N23,"T1DM. Inj. Insulin glargine 18 units SC HS, Inj. Insulin aspart 6 units SC AC breakfast, lunch and dinner. Check CBG 4 times a day. If CBG < 70 mg/dL, take 15 g glucose and recheck in 15 min.","- T1DM (Type 1 Diabetes)
+- Inject insulin glargine 18 units under the skin at bedtime
+- Inject insulin aspart 6 units under the skin before each meal (breakfast, lunch, and dinner)
+- Check your blood sugar 4 times a day
+- If your blood sugar is less than 70 mg/dL, eat 15 grams of glucose and check again in 15 minutes",,FLAGGED - clinician must check: added_numbers,"{""added_numbers"": [""1""]}",,,,
+big,N24,"5 yr old, acute otitis media. Syp. Amoxicillin 250 mg/5 ml, 7.5 ml TDS x 7 days. Syp. Paracetamol 250 mg/5 ml, 5 ml SOS for fever (min 6 hrs gap). Keep ear dry. Return if ear discharge, swelling behind the ear or high fever.","- 5-year-old with ear infection
+- Take Amoxicillin: 7.5 ml three times a day for 7 days
+- Take Paracetamol: 5 ml if fever, only when needed (wait at least 6 hours between doses)
+- Keep ear dry
+- If you see ear discharge, swelling behind the ear, or high fever, come back",,FLAGGED - clinician must check: missing_numbers,"{""missing_numbers"": [""250""]}",,,,
+big,N25,"Acute gout. T. Colchicine 0.5 mg BD x 7 days, T. Etoricoxib 90 mg OD PC x 5 days. T. Febuxostat 40 mg OD to start after 2 wks as advised in OPD. Drink 2-3 L water daily, avoid alcohol and red meat. r/v 2 wks with serum uric acid.","- Take Colchicine 0.5 mg twice a day (BD) for 7 days
+- Take Etoricoxib 90 mg once a day at bedtime (OD PC) for 5 days
+- Start taking Febuxostat 40 mg once a day (OD) after 2 weeks as advised by your doctor during the outpatient visit
+- Drink 2 to 3 liters of water every day
+- Avoid alcohol and red meat
+- Come back to the doctor in 2 weeks for a blood test to check your uric acid level",,PASSED automatic checks - clinician to approve,{},,,,
+ours,N01,"Dx: Community acquired pneumonia. Rx on discharge: Tab. Cefuroxime 500 mg BD x 5 days, Tab. Paracetamol 650 mg SOS for fever, Syp. Ambroxol 10 ml TDS x 5 days. Plenty of oral fluids. r/v in OPD after 1 wk with CXR. Return immediately if fever > 102°F or breathlessness increases.","- Take Tablet Cefuroxime 500 mg twice a day for 5 days.
+- Take Tablet Paracetamol 650 mg if you have a fever.
+- Take Syrup Ambroxol 10 ml three times a day for 5 days.
+- Drink lots of water.
+- Go to the outpatient clinic (OPD) after 1 week to check your chest X-ray.
+- Come back right away if your fever is more than 102°F or your breathing gets worse.","- 5 দিন ধরে দিনে দুবার 500 মিলিগ্রাম সেফুরক্সিম টেবিল নিন।
+- যদি আপনার জ্বর থাকে তাহলে Tablet Paracetamol 650 mg নিন।
+- 5 দিনের জন্য দিনে তিনবার 10 মিলি অ্যাম্ব্রক্সোল সিরুপ নিন।
+- প্রচুর পানি পান করুন।
+- ১ সপ্তাহ পরে আপনার বুকের এক্স- রে পরীক্ষা করার জন্য আউটপ্যাটিয়াল ক্লিনিক (ওপিডি) যান।
+- আপনার জ্বর ১০২ ডিগ্রি ফারেনসিয়াস বা আপনার শ্বাসকষ্ট খারাপ হলে অবিলম্বে ফিরে আসুন।",PASSED automatic checks - clinician to approve,{},,,,
+ours,N02,"k/c/o DM2, HTN. Discharge meds: T. Metformin 500 mg BD after food, T. Glimepiride 1 mg OD before breakfast, T. Telmisartan 40 mg OD. Check RBS twice a week and keep a record. Diabetic diet. r/v 2 wks with FBS, PPBS. If sweating, shaking or confusion, take 3 tsp sugar and come to casualty.","- Take Metformin tablet 500 mg twice a day with meals.
+- Take Glimepiride tablet 1 mg once a day before breakfast.
+- Take Telmisartan tablet 40 mg once a day.
+- Check your blood sugar level twice a week.
+- Keep a record of your blood sugar levels.
+- Follow a diabetic diet.
+- Come back for a check-up in two weeks.
+- Measure your blood sugar before and after meals.
+- If you feel sweaty, shaking, or confused, take 3 teaspoons of sugar and go to the emergency room.
+- If your blood sugar is too high or too low, call the doctor right away.","- মেটফোর্মিন ট্যাবলেট 500 মিলিগ্রাম খাবার সঙ্গে দিনে দুবার গ্রহণ করুন।
+- সকালের নাস্তার আগে দিনে একবার Glimepiride ট্যাবলেট 1 mg নিন।
+- দিনে একবার Telmisartan 40mg ট্যাবলেট নিন।
+- সপ্তাহে দুবার আপনার রক্তে শর্করার মাত্রা পরীক্ষা করুন।
+- আপনার রক্তে শর্করার মাত্রা রেকর্ড রাখুন।
+- ডায়াবেটিস ডায়েট অনুসরণ করুন।
+- দুই সপ্তাহের মধ্যে চেকআপের জন্য ফিরে আসুন।
+- খাবার খাওয়ার আগে ও পরে আপনার রক্তে চিনি পরিমাপ করুন।
+- আপনি যদি ঘাম, কম্পন বা বিভ্রান্তির অনুভূতি অনুভব করেন, তাহলে 3 চামচ চিনি নিন এবং জরুরি রুমে যান।
+- যদি আপনার রক্তে শর্করা খুব বেশি বা খুব কম থাকে, তাহলে অবিলম্বে ডাক্তারকে ফোন করুন।","FLAGGED - clinician must check: missing_numbers, bengali_missing_numbers","{""missing_numbers"": [""2""], ""bengali_missing_numbers"": [""2""]}",,,,
+ours,N03,"Dengue fever, PC on discharge 1,12,000/cumm. Adv: T. Paracetamol 650 mg SOS (max 4 tabs/day), ORS 2 L/day, avoid painkillers like ibuprofen or aspirin. Repeat CBC after 2 days. Return immediately if bleeding gums, black stools, severe abdominal pain or persistent vomiting.","- Dengue fever, your platelet count is 112,000/cumm. Take Paracetamol 650 mg if you need it (no more than 4 tablets a day). Drink 2 litres of ORS a day. Avoid painkillers like ibuprofen or aspirin.
+- Come back for a complete blood count after 2 days. 
+- If you have bleeding gums, black stools, severe abdominal pain, or persistent vomiting, come back right away.","- ডেঙ্গু জ্বর, আপনার রক্তপাতের সংখ্যা ১১২,০০০/কমি। যদি আপনার প্রয়োজন হয় তবে প্যারাসিটামল ৬৫০ মিলিগ্রাম নিন (প্রতিদিন ৪ টি ট্যাবলেট থেকে বেশি নয়) । দিনে ২ লিটার ওআরএস পান করুন। ইবুপ্রফেন বা অ্যাস্পিরিনের মতো ব্যথা নিরাময়কারী দ্রব্য এড়িয়ে চলুন।
+- দুইদিন পর রক্ত গণনার জন্য ফিরে আসুন।
+- যদি আপনার রক্তক্ষরণ থাকে, কালো পাত্র, প্রচণ্ড পেটের ব্যথা বা ধ্রুবক বমি হয়, তাহলে অবিলম্বে ফিরে আসুন।",PASSED automatic checks - clinician to approve,{},,,,
+ours,N04,"Acute pyelonephritis. T. Nitrofurantoin 100 mg BD x 7 days, T. Paracetamol 500 mg SOS. Drink 3 L water/day. Urine C/S report to be reviewed in OPD on 10/12. Return if fever > 101°F, vomiting or unable to pass urine.","- Take 100 mg of Nitrofurantoin tablet twice a day for 7 days.
+- If you need it, take 500 mg of Paracetamol.
+- Drink at least 3 liters of water a day.
+- Get your urine culture test done in the outpatient clinic on October 12th.
+- Come back if you have a fever higher than 101°F, are vomiting, or can't pass urine.","- 7 দিনের জন্য দিনে দুবার 100 মিলিগ্রাম Nitrofurantoin ট্যাবলেট নিন।
+- যদি আপনার প্রয়োজন হয়, তাহলে 500 মিলিগ্রাম প্যারাসিটামল নিন।
+- দিনে কমপক্ষে ৩ লিটার পানি পান করুন।
+- ১২ অক্টোবর আপনার পশুর সংস্কৃতি পরীক্ষা আউটপ্যাটিয়াল ক্লিনিকায় সম্পন্ন করুন।
+- যদি আপনার জ্বর ১০১ ডিগ্রি সেলসিয়াসের বেশি হয়, আপনি বমি করেন বা আপনি পশুর মাধ্যমে যেতে না পারেন, তাহলে ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, bengali_missing_numbers","{""missing_numbers"": [""10""], ""bengali_missing_numbers"": [""10""]}",,,,
+ours,N05,"Lap appendicectomy done on 02/12. Keep dressing dry, dressing change on alternate days at nearby clinic. T. Cefixime 200 mg BD x 5 days, T. Aceclofenac + Paracetamol 1 tab BD PC x 5 days, Cap. Pantoprazole 40 mg OD AC. Suture removal on POD 7-10. Avoid lifting heavy weights for 4 wks. Return if wound discharge, redness or fever.","- Keep the dressing dry. Change it every other day at the nearby clinic.
+- Take Cefixime tablets twice a day for 5 days. Take Aceclofenac + Paracetamol tablets twice a day after meals for 5 days.
+- Take Pantoprazole capsules once a day before meals.
+- The suture will be removed on day 7-10 after the operation.
+- Don't lift heavy things for 4 weeks.
+- Come back if there's any discharge, redness, or fever from the wound.","- ড্রেসিং শুকনো রাখুন, প্রতি দুই দিনেই ড্রেসিং পরিবর্তন করুন।
+- 5 দিনের জন্য দিনে দুবার Cefixime ট্যাবলেট নিন। 5 দিনের জন্য খাবার পরে দিনে দুবার Aceclofenac + Paracetamol ট্যাবলেট নিন।
+- খাবারের আগে দিনে একবার প্যানটোপ্রাজোল ক্যাপসুল গ্রহণ করুন।
+- অস্ত্রোপচারের পর ৭-১০ দিনের মধ্যে সেলাইটি সরিয়ে ফেলা হবে।
+- চার সপ্তাহ ধরে ভারী জিনিস তুলবেন না।
+- যদি কোন ফুসফুস, লালতা বা জ্বর হয়, তাহলে ফিরে এসো।","FLAGGED - clinician must check: missing_numbers, missing_key_facts, bengali_missing_numbers","{""missing_numbers"": [""02"", ""1"", ""12"", ""200"", ""40""], ""missing_key_facts"": [""cefixime + 200"", ""pantoprazole + 40""], ""bengali_missing_numbers"": [""02"", ""1"", ""12"", ""200"", ""4"", ""40""]}",,,,
+ours,N06,"Acute exacerbation of bronchial asthma. Inh. Budesonide + Formoterol 200/6 mcg 2 puffs BD with spacer, rinse mouth after use. Inh. Salbutamol 100 mcg 2 puffs PRN for breathlessness. T. Prednisolone 40 mg OD x 5 days after breakfast. Avoid dust and smoke. Return if salbutamol is needed more often than every 4 hrs or lips turn blue.","- Take Budesonide + Formoterol inhaler twice a day using a spacer. Use 2 puffs each time. Rinse your mouth after using it.
+- Take Salbutamol inhaler 2 puffs when you feel short of breath.
+- Take Prednisolone tablet once a day for 5 days after breakfast.
+- Stay away from dust and smoke.
+- Come back if you need to take Salbutamol more than 4 times a day or your lips turn blue.","- Budesonide + Formoterol inhaler দু'বার দিনে একটি spacer ব্যবহার করে নিন। প্রতিবার 2 টি শ্বাস নিন। এটি ব্যবহার করার পরে আপনার মুখ ধুয়ে ফেলুন।
+- শ্বাসকষ্টের সময় সালবুটামল ইনহেলার 2 বার নিন।
+- সকালের নাস্তার পর ৫ দিনের জন্য দিনে একবার প্রেডনিসোলন ট্যাবলেট নিন।
+- ধুলো ও ধোঁয়া থেকে দূরে থাকুন।
+- যদি আপনার দিনে ৪ বার বেশি সালবুতামল গ্রহণ করতে হয় তাহলে ফিরে আসুন অথবা আপনার ঠোঁট নীল হয়ে যাবে।","FLAGGED - clinician must check: missing_numbers, missing_key_facts, bengali_missing_numbers","{""missing_numbers"": [""100"", ""200"", ""40"", ""6""], ""missing_key_facts"": [""budesonide + 200"", ""salbutamol + 100"", ""prednisolone + 40""], ""bengali_missing_numbers"": [""100"", ""200"", ""40"", ""6""]}",,,,
+ours,N07,"Old CVA, HTN. T. Aspirin 75 mg OD after lunch, T. Atorvastatin 40 mg HS, T. Amlodipine 5 mg OD. Continue physiotherapy daily. BP check weekly. Come immediately if new weakness, slurred speech or facial deviation.","- Take 75 mg of Aspirin once a day after lunch.
+- Take 40 mg of Atorvastatin at bedtime.
+- Take 5 mg of Amlodipine by mouth.
+- Do physiotherapy exercises every day.
+- Check your blood pressure (BP) once a week.
+- Call right away if you have new weakness, slurred speech, or a funny look on your face.","- মধ্যাহ্নভোজের পর দিনে একবার ৭৫ মিলিগ্রাম অ্যাস্পিরিন নিন।
+- ঘুমের আগে 40 মিলিগ্রাম Atorvastatin নিন।
+- 5 মিলিগ্রাম Amlodipine মুখে নিন।
+- প্রতিদিন ফিজিওথেরাপি ব্যায়াম করুন।
+- সপ্তাহে একবার আপনার রক্তচাপ পরীক্ষা করুন।
+- যদি আপনার নতুন দুর্বলতা, অস্পষ্ট বক্তৃতা বা আপনার মুখের হাস্যকর চেহারা থাকে তবে অবিলম্বে কল করুন।",PASSED automatic checks - clinician to approve,{},,,,
+ours,N08,"HFrEF, EF 30%. T. Furosemide 40 mg OD morning, T. Spironolactone 25 mg OD, T. Metoprolol succinate 25 mg OD, T. Ramipril 2.5 mg OD. Fluid restriction 1.5 L/day, salt < 5 g/day. Weigh daily; if weight gain > 2 kg in 3 days, contact hospital. r/v cardiology OPD 2 wks.","- Take Furosemide tablet 40 mg once a day in the morning.
+- Take Spironolactone tablet 25 mg once a day.
+- Take Metoprolol succinate tablet 25 mg once a day.
+- Take Ramipril tablet 2.5 mg once a day.
+- Limit your fluid intake to 1.5 liters a day.
+- Keep your salt intake below 5 grams a day.
+- Weigh yourself every day.
+- If you gain more than 2 kilograms in 3 days, call the hospital.
+- See the cardiology outpatient clinic (OPD) in 2 weeks.","- সকালে দিনে একবার Furosemide 40 mg ট্যাবলেট নিন।
+- Spironolactone ট্যাবলেটটি দিনে একবার 25 mg নিন।
+- Metoprolol succinate tablet 25 mg দিনে একবার নিন।
+- দিনে একবার Ramipril 2.5 mg ট্যাবলেট নিন।
+- দিনে ১.৫ লিটার তরল গ্রহণ করুন।
+- প্রতিদিন আপনার লবণের পরিমাণ ৫ গ্রামের নিচে রাখুন।
+- নিজেকে প্রতিদিন ওজন করো।
+- যদি আপনি ৩ দিনে ২ কেজি বেশি ওজন অর্জন করেন, তাহলে হাসপাতালে কল করুন।
+- ২ সপ্তাহের মধ্যে কার্ডিওলজি অ্যাম্বুলেন্ট ক্লিনিক (ওপিডি) দেখুন।","FLAGGED - clinician must check: missing_numbers, missing_key_facts, bengali_missing_numbers","{""missing_numbers"": [""30""], ""missing_key_facts"": [""2 kg|2kg""], ""bengali_missing_numbers"": [""30""]}",,,,
+ours,N09,"Pulmonary TB, CBNAAT positive, rifampicin sensitive. ATT (4FDC) 3 tabs OD on empty stomach daily x 2 months under NTEP, then review. T. Pyridoxine 10 mg OD. Urine may turn orange-red, this is expected. Do not stop ATT on your own. Return if yellow eyes, vomiting or joint pain.","- Take ATT (TB medicines) three times a day on an empty stomach for two months under the National TB Programme. Then see a doctor again.
+- Take 10 mg of Pyridoxine once a day.
+- Your urine might turn orange-red, this is normal.
+- Don't stop taking ATT without talking to a doctor.
+- Come back if you have yellow eyes, vomiting, or joint pain.","- জাতীয় যক্ষ্মা কর্মসূচির আওতায় দুই মাসের জন্য দিনে তিনবার খালি পেটে এটিটি (টিবি ওষুধ) গ্রহণ করুন। তারপরে আবার ডাক্তারের সঙ্গে দেখা করুন।
+- দিনে একবার ১০ মিলিগ্রাম পাইরিডক্সিন নিন।
+- আপনার পশম কমলা-লাল হয়ে যেতে পারে, এটা স্বাভাবিক।
+- ডাক্তারের সাথে কথা না বলেই এটিটি নেওয়া বন্ধ করবেন না।
+- আপনার যদি হলুদ চোখ, বমি বা জয়েন্ট ব্যথা থাকে তবে ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, missing_drugs, missing_key_facts, bengali_missing_numbers","{""missing_numbers"": [""2"", ""3"", ""4""], ""missing_drugs"": [""rifampicin""], ""missing_key_facts"": [""3"", ""2 month""], ""bengali_missing_numbers"": [""2"", ""3"", ""4""]}",,,,
+ours,N10,"3 yr old, acute gastroenteritis with some dehydration. ORS 100 ml after each loose stool, Syp. Zinc 20 mg OD x 14 days, continue breastfeeding and normal diet. Return if blood in stools, not passing urine for 6 hrs, very drowsy or unable to drink.","- Give ORS (Oral Rehydration Solution) 100 ml after each loose stool.
+- Give syrup zinc 20 mg once a day for 14 days.
+- Keep breastfeeding and eat normally.
+- Come back if there's blood in the stools.
+- Don't pass urine for 6 hours.
+- Be very drowsy or can't drink.
+- If you're not better after 3 days, call the doctor.","- প্রতিটি ফ্রিজ পরে 100 মিলি ওআরএস (ওরাল রিহাইড্রেশন সলিউশন) দিন।
+- 14 দিনের জন্য দিনে একবার 20 মিলিগ্রাম জিংক সিরিপ দিন।
+- বুকের দুধ খাওয়ানো এবং স্বাভাবিকভাবে খাওয়ানো চালিয়ে যান।
+- আসুন, যদি স্টেলে রক্ত থাকে।
+- ৬ ঘণ্টার জন্য ঘ্রাণ দিয়ে যেতে হবে না।
+- খুব নিদ্রাহীন বা পান করতে পারে না।
+- ৩ দিন পর যদি ভালো না হয়, তাহলে ডাক্তারকে ফোন করুন।",PASSED automatic checks - clinician to approve,{},,,,
+ours,N11,"NVD on 28/11, baby boy 3.1 kg. T. Ferrous sulphate + Folic acid 1 tab OD x 3 months, T. Calcium 500 mg BD x 3 months. Exclusive breastfeeding. Return if heavy bleeding (soaking more than 1 pad/hr), fever, foul smelling discharge or headache with blurred vision.","- Normal vaginal delivery on November 28th, baby boy weighs 3.1 kg. Take 1 tablet of Ferrous sulphate and folic acid once a day for 3 months. Take 500 mg of Calcium twice a day for 3 months. Breastfeed only. Come back if you have heavy bleeding (using more than 1 pad an hour), fever, bad-smelling discharge, or a headache with blurry vision.","- ২৮ নভেম্বর স্বাভাবিক যোনির জন্ম, শিশুর ওজন ৩.১ কেজি। ৩ মাস ধরে দিনে একবার ফেরোস সালফ্যাট এবং ফোলিক অ্যাসিডের ১ ট্যাবলেট নিন। ৩ মাস ধরে দিনে দুবার ৫০০ মিলিগ্রাম ক্যালসিয়াম নিন। কেবলমাত্র স্তন্যপান করুন। যদি আপনার ভারী রক্তপাত হয় (ঘণ্টায় ১ প্যাডের বেশি ব্যবহার করা হয়), জ্বর, খারাপ গন্ধের স্রাব বা মূর্খ দৃষ্টি সহ মাথাব্যথা থাকে তবে ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, bengali_missing_numbers","{""missing_numbers"": [""11""], ""bengali_missing_numbers"": [""11""]}",,,,
+ours,N12,"DVT left leg. T. Warfarin 3 mg OD at 6 pm. INR check on 08/12, target 2-3. Do not take painkillers without asking a doctor. Return if blood in urine, black stools or bleeding gums.","Blood clot in your leg (DVT). Take Warfarin tablet 3 mg once a day at 6 pm. Check your INR level on August 12th. The target range is 2-3. Do not take painkillers without asking a doctor. If you see blood in your urine, black stools, or bleeding gums, return to the hospital.","- আপনার পায়ে রক্ত জমাট বাঁধন (DVT) । প্রতিদিন একবার সন্ধ্যা ৬ টায় ওয়ারফারিন ট্যাবলেট ৩ মিলিগ্রাম নিন। ১২ আগস্ট আপনার আইএনআর স্তর পরীক্ষা করুন। লক্ষ্যমাত্রা ২-৩। ডাক্তারকে না জানিয়ে ব্যথার নিপীড়ন করবেন না। যদি আপনার মূত্র, কালো শুক্রাণু বা রক্তপাতের রসদ দেখা যায়, তাহলে হাসপাতালে ফিরে যান।","FLAGGED - clinician must check: missing_numbers, bengali_missing_numbers","{""missing_numbers"": [""08""], ""bengali_missing_numbers"": [""08""]}",,,,
+ours,N13,"COPD exacerbation. Inh. Tiotropium 18 mcg OD, Inh. Salbutamol 2 puffs SOS, T. Azithromycin 500 mg OD x 3 days. Home O2 1-2 L/min to keep SpO2 88-92%. Stop smoking. Return if drowsy or SpO2 < 88%.","- Take Tiotropium 18 mcg once a day.
+- If you need it, take Salbutamol 2 puffs.
+- Take Azithromycin 500 mg once a day for 3 days.
+- Get home oxygen at 1-2 liters per minute to keep your oxygen level (SpO2) between 88-92%.
+- Stop smoking.
+- Come back if you feel drowsy or your oxygen level is below 88%.","- দিনে একবার টিওট্রোপিয়াম ১৮ এমসিজি নিন।
+- যদি আপনার প্রয়োজন হয়, সালবুতামল 2 টি শ্বাস নিন।
+- আজিত্রোমাইসিন 500 মিলিগ্রাম দিনে একবার 3 দিনের জন্য নিন।
+- আপনার অক্সিজেন স্তর (SpO2) 88-92% এর মধ্যে রাখতে প্রতি মিনিটে 1-2 লিটার অক্সিজেন পান।
+- ধূমপান বন্ধ করো।
+- আপনি যদি ঘুমিয়ে থাকেন অথবা আপনার অক্সিজেনের মাত্রা ৮৮% এর নিচে থাকে তাহলে ফিরে আসুন।",PASSED automatic checks - clinician to approve,{},,,,
+ours,N14,"CKD stage 4. T. Sodium bicarbonate 500 mg TDS, T. Calcium acetate 667 mg TDS with meals, Inj. Erythropoietin 4000 IU SC once weekly. Low potassium diet, fluid 1 L/day. RFT and Hb after 2 wks. Return if breathless, swelling or reduced urine.","- Take 500 mg of Sodium bicarbonate three times a day. - Take 667 mg of Calcium acetate three times a day with your meals. - Get an injection of Erythropoietin 4000 units under your skin once a week. - Eat a low-potassium diet. - Drink 1 liter of water a day. - Have a blood test called RFT and check your hemoglobin level after two weeks. - Come back if you feel breathless, have swelling, or have less urine.","- প্রতিদিন তিনবার ৫০০ মিলিগ্রাম সোডিয়াম বাইকার্বনেট নিন। - আপনার খাবারের সাথে দিনে তিনবার ৬৬৭ মিলিগ্রাম ক্যালসিয়াম অ্যাসিটেট নিন। - সপ্তাহে একবার আপনার ত্বকের নীচে ৪০০০ ইউনিট এর ইরিথ্রোপয়েটিনের ইনজেকশন নিন। - কম পটাসিয়ামযুক্ত ডায়েট খাবেন। - দিনে ১ লিটার পানি পান করুন। - রক্ত পরীক্ষা করুন, যার নাম RFT এবং দুই সপ্তাহ পরে আপনার হিমোগ্লোবিনের মাত্রা পরীক্ষা করুন। - যদি আপনার শ্বাসকষ্ট, প্রদাহ বা ঘাম কমে থাকে তবে ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, bengali_missing_numbers","{""missing_numbers"": [""2"", ""4""], ""bengali_missing_numbers"": [""2"", ""4""]}",,,,
+ours,N15,"Closed fracture distal radius right, below-elbow POP cast applied. Keep hand elevated. Move fingers every hour. T. Paracetamol 650 mg TDS x 5 days. Cast check after 1 wk, X-ray at 3 wks. Return immediately if fingers become blue, numb or cast feels very tight.","- Keep your hand up high. Move your fingers every hour.
+- Take three tablets of Paracetamol three times a day for five days.
+- Check the cast after a week and have an X-ray at three weeks.
+- Come back right away if your fingers turn blue, feel numb, or the cast feels very tight.","- হাতটা উপরে রাখো, আঙুলগুলো ঘণ্টায় ঘন্টা বাড়িয়ে দাও।
+- পাঁচদিন ধরে দিনে তিনবার প্যারাসিটামল ট্যাবলেট নিন।
+- এক সপ্তাহ পরে কাস্ট চেক করুন এবং তিন সপ্তাহ পরে এক্স-রে নিন।
+- যদি আপনার আঙুলগুলো নীল হয়ে যায়, অস্থির হয়ে যায় অথবা গর্তটি খুব টান হয়ে যায়, তাহলে তাড়াতাড়ি ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, missing_key_facts, bengali_missing_numbers","{""missing_numbers"": [""1"", ""3"", ""5"", ""650""], ""missing_key_facts"": [""paracetamol + 650"", ""3""], ""bengali_missing_numbers"": [""1"", ""3"", ""5"", ""650""]}",,,,
+ours,N16,"P. vivax malaria. T. Chloroquine total 1500 mg over 3 days (600 mg, 600 mg, 300 mg). T. Primaquine 15 mg OD x 14 days after food (G6PD normal). Return if dark urine, yellow eyes or fever persists > 3 days.","- Take 600 mg of Chloroquine three times a day for 3 days.
+- Take 15 mg of Primaquine once a day for 14 days.
+- If you have dark urine, yellow eyes, or fever for more than 3 days, come back to the hospital.","- ৩ দিনের জন্য দিনে তিনবার ৬০০ মিলিগ্রাম ক্লোরোকুইন নিন।
+- ১৪ দিনের জন্য দিনে একবার ১৫ মিলিগ্রাম প্রাইমাকুইন নিন।
+- যদি আপনার মূত্র অন্ধকার, হলুদ চোখ বা জ্বর 3 দিনের বেশি সময় ধরে থাকে, তাহলে হাসপাতালে ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, missing_key_facts, bengali_missing_numbers","{""missing_numbers"": [""1500"", ""300""], ""missing_key_facts"": [""chloroquine + 1500"", ""300""], ""bengali_missing_numbers"": [""1500"", ""300""]}",,,,
+ours,N17,"Hypothyroidism. T. Levothyroxine 50 mcg OD on empty stomach, 30 min before breakfast. TSH after 6 wks. Do not take with calcium or iron tablets within 4 hrs.","- Take your medicine called Levothyroxine (50 mcg) once a day at breakfast time. It should be taken on an empty stomach, about 30 minutes before you eat.
+- After 6 weeks, get a blood test to check how well your thyroid is working.
+- Don't take this medicine with calcium or iron pills for at least 4 hours.","- আপনার Levothyroxine (50 mcg) নামক ওষুধটি সকালের নাস্তা করার সময় দিনে একবার নিন। এটি খালি পেটে খাওয়া উচিত, খাবার আগে প্রায় ৩০ মিনিট আগে।
+- ৬ সপ্তাহ পর রক্ত পরীক্ষা করে দেখুন আপনার থাইরয়েড কতটা ভালো কাজ করছে।
+- এই ঔষধটি কমপক্ষে ৪ ঘন্টার জন্য ক্যালসিয়াম বা আয়রন পিলের সাথে গ্রহণ করবেন না।",PASSED automatic checks - clinician to approve,{},,,,
+ours,N18,"First episode of GTCS. T. Levetiracetam 500 mg BD. No driving, swimming or working at heights until review. r/v neurology OPD 4 wks with EEG. If a seizure lasts > 5 min, take to nearest hospital.","- Take 500 mg of Levetiracetam tablet twice a day.
+- Don't drive, swim, or work at heights until you see a doctor again.
+- Go to the neurology outpatient clinic (OPD) in 4 weeks for an EEG brain test.
+- If a seizure lasts longer than 5 minutes, go to the nearest hospital right away.","- দিনে দুবার ৫০০ মিলিগ্রাম লেভেটিরাসেটাম ট্যাবলেট নিন।
+- ডাক্তারের কাছে ফিরে না আসা পর্যন্ত গাড়ি চালাবেন না, সাঁতার কাটবেন না, উচ্চতায় কাজ করবেন না।
+- চার সপ্তাহের মধ্যে নিউরোলজি অ্যাম্বুলেন্ট ক্লিনিক (ওপিডি) যান, মস্তিষ্কের ইইজি পরীক্ষা করতে।
+- যদি ৫ মিনিটের বেশি সময় ধরে আক্রমণ হয়, তাহলে অবিলম্বে নিকটতম হাসপাতালে যান।",FLAGGED - clinician must check: bengali_missing_numbers,"{""bengali_missing_numbers"": [""4""]}",,,,
+ours,N19,"Inferior wall MI, PTCA to RCA done. T. Aspirin 75 mg OD, T. Ticagrelor 90 mg BD (do NOT stop for 12 months), T. Atorvastatin 80 mg HS, T. Metoprolol 25 mg BD. Cardiac rehab. Return if chest pain > 15 min, sweating or breathlessness.","- Take 75 mg of Aspirin once a day.
+- Take 90 mg of Ticagrelor twice a day (don't stop for 12 months).
+- Take 80 mg of Atorvastatin at bedtime.
+- Take 25 mg of Metoprolol twice a day.
+- Go to cardiac rehab.
+- Come back if you have chest pain that lasts longer than 15 minutes, sweats, or feels short of breath.","- দিনে একবার ৭৫ মিলিগ্রাম অ্যাস্পিরিন নিন।
+- দিনে দুবার ৯০ মিলিগ্রাম টিকাগ্রেলর গ্রহণ করুন (১২ মাসের জন্য থামবেন না) ।
+- ঘুমের আগে ৮০ মিলিগ্রাম অটোরভাস্টাটিন নিন।
+- দিনে দুবার ২৫ মিলিগ্রাম মেটোপ্রোলল নিন।
+- হার্দিয়াল রিহেবিতে যাও।
+- যদি আপনার বুকের ব্যথা ১৫ মিনিটেরও বেশি সময় ধরে থাকে, ঘাম হয় বা শ্বাসকষ্ট হয় তবে ফিরে আসুন।",PASSED automatic checks - clinician to approve,{},,,,
+ours,N20,"Cellulitis right leg. T. Amoxicillin-clavulanate 625 mg TDS x 7 days, T. Paracetamol 650 mg SOS. Keep leg elevated. Mark edge of redness daily. r/v in 3 days. Return if redness spreads beyond the mark or fever > 101°F.","- Take Amoxicillin-clavulanate tablet three times a day for 7 days. It's called 625 mg.
+- If you feel sick, take Paracetamol 650 mg.
+- Keep your leg up above your heart.
+- Mark the edge of the redness every day.
+- Come back in 3 days.
+- If the redness gets bigger or you have a fever higher than 101°F, come back sooner.","- ৭ দিনের জন্য দিনে তিনবার আমোক্সিকিলিন-ক্লাবুলান্যাট ট্যাবলেট নিন। এটিকে ৬২৫ মিলিগ্রাম বলা হয়।
+- আপনি যদি অসুস্থ বোধ করেন, তাহলে ৬৫০ মিলিগ্রাম প্যারাসিটামল নিন।
+- তোমার পাকে হৃদয়ের উপরে রাখো।
+- প্রতিদিন লাল হয়ে যাওয়ার মাত্রা চিহ্নিত করুন।
+- তিন দিনের মধ্যে ফিরে আসো।
+- যদি লালতা বাড়তে থাকে অথবা আপনার জ্বর ১০১ ডিগ্রি ফারেনশিয়াসের উপরে থাকে, তাহলে তাড়াতাড়ি ফিরে আসুন।",FLAGGED - clinician must check: bengali_missing_numbers,"{""bengali_missing_numbers"": [""3""]}",,,,
+ours,N21,"Acute viral hepatitis A. TB 6.8 mg/dL on discharge. Rest, normal diet, avoid alcohol and paracetamol. LFT after 1 wk. Return if confusion, excessive sleepiness, vomiting or bleeding.","- Rest
+- Eat normally
+- Don't drink alcohol or take paracetamol
+- Get your liver test done after a week
+- Come back if you feel confused, very sleepy, throw up, or bleed
+
+- - - -
+- TB level is 6.8 mg/dL
+- Go home now
+- Don't worry if you feel sick or tired
+- Your liver will be checked again in a week
+- If you have any of these problems, come back to see us","- বিশ্রাম
+- স্বাভাবিকভাবে খাও
+- অ্যালকোহল পান করবেন না অথবা প্যারাসিটামল গ্রহণ করবেন না
+- এক সপ্তাহ পর আপনার লিভারের পরীক্ষা করুন
+- যদি আপনি বিভ্রান্ত, খুব ঘুমন্ত, বমি বা রক্তপাত অনুভব করেন তবে ফিরে আসুন
+- - আমি ...
+- যক্ষ্মা স্তর ৬.৮ মিলিগ্রাম/ডিএল
+- এখন বাড়ি যাও।
+- আপনি যদি অসুস্থ বা ক্লান্ত বোধ করেন তবে চিন্তা করবেন না
+- এক সপ্তাহের মধ্যে আপনার লিভার আবার চেক করা হবে
+- যদি আপনার কোন সমস্যা হয়, তাহলে আমাদের কাছে ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, bengali_missing_numbers","{""missing_numbers"": [""1""], ""bengali_missing_numbers"": [""1""]}",,,,
+ours,N22,"Gestational HTN, 32 wks. T. Labetalol 100 mg TDS, T. Aspirin 75 mg HS. Count foetal movements daily (at least 10 in 12 hrs). BP check twice weekly. Return immediately if headache, blurred vision, upper abdominal pain or reduced foetal movements.","- Take Labetalol 100 mg three times a day.
+- Take Aspirin 75 mg at bedtime.
+- Count your baby's movements every day (at least 10 in 12 hours).
+- Check your blood pressure twice a week.
+- Call right away if you have a headache, blurry vision, upper stomach pain, or fewer baby movements than usual.","- দিনে তিনবার ল্যবেটালল ১০০ মিলিগ্রাম নিন।
+- ঘুমের আগে ৭৫ মিলিগ্রাম অ্যাস্পিরিন নিন।
+- প্রতিদিন আপনার শিশুর গতিবিধি গণনা করুন (প্রতি ১২ ঘণ্টায় অন্তত ১০) ।
+- সপ্তাহে দুবার রক্তচাপ পরীক্ষা করুন।
+- মাথা ব্যথা, দৃষ্টি ব্যাধি, উপরের পেটের ব্যথা বা স্বাভাবিকের চেয়ে কম শিশুর চলাচল হলে অবিলম্বে ফোন করুন।","FLAGGED - clinician must check: missing_numbers, bengali_missing_numbers","{""missing_numbers"": [""32""], ""bengali_missing_numbers"": [""32""]}",,,,
+ours,N23,"T1DM. Inj. Insulin glargine 18 units SC HS, Inj. Insulin aspart 6 units SC AC breakfast, lunch and dinner. Check CBG 4 times a day. If CBG < 70 mg/dL, take 15 g glucose and recheck in 15 min.","- Take 18 units of insulin glargine under your skin at bedtime.
+- Take 6 units of insulin aspart under your skin before each meal (breakfast, lunch, dinner).
+- Check your finger-prick blood sugar 4 times a day.
+- If your finger-prick blood sugar is below 70 mg/dL, take 15 grams of glucose and check again in 15 minutes.","- ঘুমের সময় আপনার ত্বকের নীচে 18 ইউনিট ইনসুলিন গ্লার্জিন নিন।
+- প্রতিটি খাবারের আগে (প্রাতঃরাশ, মধ্যাহ্নভোজ, রাতের খাবার) আপনার ত্বকের নীচে 6 ইউনিট ইনসুলিন অ্যাস্পার্ট নিন।
+- দিনে চারবার আপনার রক্তে চিনি পরীক্ষা করুন।
+- যদি আপনার রক্তে গ্লুকোজের মাত্রা ৭০ মিলিগ্রাম/ডিএল এর নিচে থাকে, তাহলে ১৫ গ্রাম গ্লুকোজ নিন এবং ১৫ মিনিটের মধ্যে আবার পরীক্ষা করুন।",FLAGGED - clinician must check: bengali_missing_numbers,"{""bengali_missing_numbers"": [""4""]}",,,,
+ours,N24,"5 yr old, acute otitis media. Syp. Amoxicillin 250 mg/5 ml, 7.5 ml TDS x 7 days. Syp. Paracetamol 250 mg/5 ml, 5 ml SOS for fever (min 6 hrs gap). Keep ear dry. Return if ear discharge, swelling behind the ear or high fever.","- Give your child syrup of amoxicillin three times a day for seven days. It's 250 mg in 5 ml each time.
+- Give your child syrup of paracetamol five times a day if they have a fever. It's 250 mg in 5 ml each time.
+- Keep the ear dry.
+- Come back if there's ear discharge, swelling behind the ear, or a high fever.","- ৭ দিন ধরে দিনে তিনবার আপনার শিশুর জন্য অ্যামোক্সিকিলিনের সিরিপ দিন। এটি প্রতিবার ৫ মিলিলেটে ২৫০ মিলিগ্রাম।
+- যদি আপনার শিশুকে জ্বর হয় তাহলে দিনে পাঁচবার প্যারাসিটামল সিরিপ দিন। এটি প্রতিবার ৫ মিলিলে ২৫০ মিলিগ্রাম।
+- কান শুষ্ক রাখুন।
+- যদি কানে ফুসফুস হয়, কানের পিছনে ফুসফুস হয় অথবা উচ্চ জ্বর হয় তাহলে ফিরে আসুন।","FLAGGED - clinician must check: missing_numbers, missing_key_facts, bengali_missing_numbers","{""missing_numbers"": [""6"", ""7"", ""7.5""], ""missing_key_facts"": [""amoxicillin + 7.5"", ""6""], ""bengali_missing_numbers"": [""6"", ""7.5""]}",,,,
+ours,N25,"Acute gout. T. Colchicine 0.5 mg BD x 7 days, T. Etoricoxib 90 mg OD PC x 5 days. T. Febuxostat 40 mg OD to start after 2 wks as advised in OPD. Drink 2-3 L water daily, avoid alcohol and red meat. r/v 2 wks with serum uric acid.","- Take Colchicine 0.5 mg twice a day for 7 days.
+- Take Etoricoxib 90 mg once a day after meals for 5 days.
+- Start taking Febuxostat 40 mg once a day after 2 weeks at the outpatient clinic (OPD).
+- Drink 2-3 liters of water daily.
+- Avoid alcohol and red meat.
+- Come back for a check-up in 2 weeks to see how your uric acid levels are doing.","- ৭ দিনের জন্য দিনে দুবার কলচিকিন ০.৫ মিলিগ্রাম নিন।
+- 5 দিনের জন্য খাবার পরে দিনে একবার Etoricoxib 90 mg নিন।
+- আউটপ্যাটিয়াল ক্লিনিকে (ওপিডি) ২ সপ্তাহ পরে দিনে একবার ফিবুক্সোস্ট্যাট ৪০ মিগ্রা গ্রহণ শুরু করুন।
+- প্রতিদিন ২-৩ লিটার পানি পান করুন।
+- মদ্যপান এবং লাল মাংস এড়িয়ে চলুন।
+- দুই সপ্তাহের মধ্যে আপনার ইউরিক অ্যাসিডের মাত্রা কেমন আছে তা দেখার জন্য চেকআপের জন্য ফিরে আসুন।",PASSED automatic checks - clinician to approve,{},,,,
+rule,N01,"Dx: Community acquired pneumonia. Rx on discharge: Tab. Cefuroxime 500 mg BD x 5 days, Tab. Paracetamol 650 mg SOS for fever, Syp. Ambroxol 10 ml TDS x 5 days. Plenty of oral fluids. r/v in OPD after 1 wk with CXR. Return immediately if fever > 102°F or breathlessness increases.","- Diagnosis: chest infection (pneumonia).
+- Medicines on discharge: Tablet Cefuroxime 500 mg twice daily for 5 days, Tablet Paracetamol 650 mg if needed for fever, Syrup Ambroxol 10 ml three times daily for 5 days.
+- Plenty of water and other drinks.
+- review in outpatient clinic (OPD) after 1 week with chest X-ray.
+- Return right away if fever more than 102°F or breathlessness increases.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N02,"k/c/o DM2, HTN. Discharge meds: T. Metformin 500 mg BD after food, T. Glimepiride 1 mg OD before breakfast, T. Telmisartan 40 mg OD. Check RBS twice a week and keep a record. Diabetic diet. r/v 2 wks with FBS, PPBS. If sweating, shaking or confusion, take 3 tsp sugar and come to casualty.","- known case of type 2 diabetes, high blood pressure.
+- Discharge meds: Tablet Metformin 500 mg twice daily after food, Tablet Glimepiride 1 mg once daily before breakfast, Tablet Telmisartan 40 mg once daily.
+- Check random blood sugar twice a week and keep a record.
+- Diabetic diet.
+- review 2 weeks with fasting blood sugar, blood sugar after food.
+- If sweating, shaking or confusion, take 3 tsp sugar and come to casualty.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N03,"Dengue fever, PC on discharge 1,12,000/cumm. Adv: T. Paracetamol 650 mg SOS (max 4 tabs/day), ORS 2 L/day, avoid painkillers like ibuprofen or aspirin. Repeat CBC after 2 days. Return immediately if bleeding gums, black stools, severe abdominal pain or persistent vomiting.","- Dengue fever, after meals on discharge 1,12,000/cumm.
+- Advice: Tablet Paracetamol 650 mg if needed (max 4 tablets a day), ORS 2 litres a day, avoid painkillers like ibuprofen or aspirin.
+- Repeat complete blood count after 2 days.
+- Return right away if bleeding gums, black stools, severe tummy pain or continuing vomiting.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N04,"Acute pyelonephritis. T. Nitrofurantoin 100 mg BD x 7 days, T. Paracetamol 500 mg SOS. Drink 3 L water/day. Urine C/S report to be reviewed in OPD on 10/12. Return if fever > 101°F, vomiting or unable to pass urine.","- sudden kidney infection.
+- Tablet Nitrofurantoin 100 mg twice daily for 7 days, Tablet Paracetamol 500 mg if needed.
+- Drink 3 L water/day.
+- Urine culture test report to be reviewed in outpatient clinic (OPD) on 10/12.
+- Return if fever more than 101°F, vomiting or unable to pass urine.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N05,"Lap appendicectomy done on 02/12. Keep dressing dry, dressing change on alternate days at nearby clinic. T. Cefixime 200 mg BD x 5 days, T. Aceclofenac + Paracetamol 1 tab BD PC x 5 days, Cap. Pantoprazole 40 mg OD AC. Suture removal on POD 7-10. Avoid lifting heavy weights for 4 wks. Return if wound discharge, redness or fever.","- keyhole operation to remove the appendix done on 02/12.
+- Keep dressing dry, dressing change on alternate days at nearby clinic.
+- Tablet Cefixime 200 mg twice daily for 5 days, Tablet Aceclofenac + Paracetamol 1 tablet twice daily after meals for 5 days, Capsule Pantoprazole 40 mg once daily before meals.
+- stitch removal on day after operation 7-10.
+- Avoid lifting heavy weights for 4 weeks.
+- Return if wound discharge, redness or fever.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N06,"Acute exacerbation of bronchial asthma. Inh. Budesonide + Formoterol 200/6 mcg 2 puffs BD with spacer, rinse mouth after use. Inh. Salbutamol 100 mcg 2 puffs PRN for breathlessness. T. Prednisolone 40 mg OD x 5 days after breakfast. Avoid dust and smoke. Return if salbutamol is needed more often than every 4 hrs or lips turn blue.","- sudden flare-up of asthma.
+- Inhaler Budesonide + Formoterol 200/6 mcg 2 puffs twice daily with spacer, rinse mouth after use.
+- Inhaler Salbutamol 100 mcg 2 puffs as needed for breathlessness.
+- Tablet Prednisolone 40 mg once daily for 5 days after breakfast.
+- Avoid dust and smoke.
+- Return if salbutamol is needed more often than every 4 hours or lips turn blue.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N07,"Old CVA, HTN. T. Aspirin 75 mg OD after lunch, T. Atorvastatin 40 mg HS, T. Amlodipine 5 mg OD. Continue physiotherapy daily. BP check weekly. Come immediately if new weakness, slurred speech or facial deviation.","- Old cerebrovascular accident (CVA), high blood pressure.
+- Tablet Aspirin 75 mg once daily after lunch, Tablet Atorvastatin 40 mg at bedtime, Tablet Amlodipine 5 mg once daily.
+- Continue physiotherapy daily.
+- blood pressure (BP) check weekly.
+- Come right away if new weakness, slurred speech or facial drooping.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N08,"HFrEF, EF 30%. T. Furosemide 40 mg OD morning, T. Spironolactone 25 mg OD, T. Metoprolol succinate 25 mg OD, T. Ramipril 2.5 mg OD. Fluid restriction 1.5 L/day, salt < 5 g/day. Weigh daily; if weight gain > 2 kg in 3 days, contact hospital. r/v cardiology OPD 2 wks.","- heart failure, heart pumping strength (EF) 30%.
+- Tablet Furosemide 40 mg once daily morning, Tablet Spironolactone 25 mg once daily, Tablet Metoprolol succinate 25 mg once daily, Tablet Ramipril 2.5 mg once daily.
+- limit drinks to 1.5 litres a day, salt less than 5 g/day.
+- Weigh daily; if weight gain more than 2 kg in 3 days, contact hospital.
+- review cardiology outpatient clinic (OPD) 2 weeks.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N09,"Pulmonary TB, CBNAAT positive, rifampicin sensitive. ATT (4FDC) 3 tabs OD on empty stomach daily x 2 months under NTEP, then review. T. Pyridoxine 10 mg OD. Urine may turn orange-red, this is expected. Do not stop ATT on your own. Return if yellow eyes, vomiting or joint pain.","- Pulmonary tuberculosis (TB), CBNAAT positive, rifampicin sensitive.
+- TB medicines (ATT) (4FDC) 3 tabs once daily on empty stomach daily for 2 months under national TB programme (NTEP), then review.
+- Tablet Pyridoxine 10 mg once daily.
+- Urine may turn orange-red, this is expected.
+- Do not stop TB medicines (ATT) on your own.
+- Return if yellow eyes, vomiting or joint pain.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N10,"3 yr old, acute gastroenteritis with some dehydration. ORS 100 ml after each loose stool, Syp. Zinc 20 mg OD x 14 days, continue breastfeeding and normal diet. Return if blood in stools, not passing urine for 6 hrs, very drowsy or unable to drink.","- 3 years old, sudden stomach infection with loose motions with some loss of body water.
+- ORS 100 ml after each loose stool, Syrup Zinc 20 mg once daily for 14 days, continue breastfeeding and normal diet.
+- Return if blood in stools, not passing urine for 6 hours, very drowsy or unable to drink.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N11,"NVD on 28/11, baby boy 3.1 kg. T. Ferrous sulphate + Folic acid 1 tab OD x 3 months, T. Calcium 500 mg BD x 3 months. Exclusive breastfeeding. Return if heavy bleeding (soaking more than 1 pad/hr), fever, foul smelling discharge or headache with blurred vision.","- normal vaginal delivery (NVD) on 28/11, baby boy 3.1 kg.
+- Tablet Ferrous sulphate + Folic acid 1 tablet once daily for 3 months, Tablet Calcium 500 mg twice daily for 3 months.
+- only breast milk for the baby.
+- Return if heavy bleeding (soaking more than 1 pad an hour), fever, foul smelling discharge or headache with blurred vision.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N12,"DVT left leg. T. Warfarin 3 mg OD at 6 pm. INR check on 08/12, target 2-3. Do not take painkillers without asking a doctor. Return if blood in urine, black stools or bleeding gums.","- blood clot in the leg vein (DVT) left leg.
+- Tablet Warfarin 3 mg once daily at 6 pm.
+- INR blood test check on 08/12, target 2-3.
+- Do not take painkillers without asking a doctor.
+- Return if blood in urine, black stools or bleeding gums.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N13,"COPD exacerbation. Inh. Tiotropium 18 mcg OD, Inh. Salbutamol 2 puffs SOS, T. Azithromycin 500 mg OD x 3 days. Home O2 1-2 L/min to keep SpO2 88-92%. Stop smoking. Return if drowsy or SpO2 < 88%.","- COPD (long-term lung disease) flare-up.
+- Inhaler Tiotropium 18 mcg once daily, Inhaler Salbutamol 2 puffs if needed, Tablet Azithromycin 500 mg once daily for 3 days.
+- Home oxygen 1-2 litres per minute to keep oxygen level (SpO2) 88-92%.
+- Stop smoking.
+- Return if drowsy or oxygen level (SpO2) less than 88%.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N14,"CKD stage 4. T. Sodium bicarbonate 500 mg TDS, T. Calcium acetate 667 mg TDS with meals, Inj. Erythropoietin 4000 IU SC once weekly. Low potassium diet, fluid 1 L/day. RFT and Hb after 2 wks. Return if breathless, swelling or reduced urine.","- chronic kidney disease stage 4.
+- Tablet Sodium bicarbonate 500 mg three times daily, Tablet Calcium acetate 667 mg three times daily with meals, Injection Erythropoietin 4000 units subcutaneous once weekly.
+- Low potassium diet, fluid 1 litres a day.
+- renal function test (RFT) and haemoglobin after 2 weeks.
+- Return if breathless, swelling or reduced urine.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N15,"Closed fracture distal radius right, below-elbow POP cast applied. Keep hand elevated. Move fingers every hour. T. Paracetamol 650 mg TDS x 5 days. Cast check after 1 wk, X-ray at 3 wks. Return immediately if fingers become blue, numb or cast feels very tight.","- broken bone wrist bone right, below-elbow plaster cast applied.
+- Keep hand raised.
+- Move fingers every hour.
+- Tablet Paracetamol 650 mg three times daily for 5 days.
+- Cast check after 1 week, X-ray at 3 weeks.
+- Return right away if fingers become blue, numb or cast feels very tight.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N16,"P. vivax malaria. T. Chloroquine total 1500 mg over 3 days (600 mg, 600 mg, 300 mg). T. Primaquine 15 mg OD x 14 days after food (G6PD normal). Return if dark urine, yellow eyes or fever persists > 3 days.","- P.
+- vivax malaria.
+- Tablet Chloroquine total 1500 mg over 3 days (600 mg, 600 mg, 300 mg).
+- Tablet Primaquine 15 mg once daily for 14 days after food (G6PD normal).
+- Return if dark urine, yellow eyes or fever persists more than 3 days.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N17,"Hypothyroidism. T. Levothyroxine 50 mcg OD on empty stomach, 30 min before breakfast. TSH after 6 wks. Do not take with calcium or iron tablets within 4 hrs.","- low thyroid.
+- Tablet Levothyroxine 50 mcg once daily on empty stomach, 30 min before breakfast.
+- TSH thyroid blood test after 6 weeks.
+- Do not take with calcium or iron tablets within 4 hours.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N18,"First episode of GTCS. T. Levetiracetam 500 mg BD. No driving, swimming or working at heights until review. r/v neurology OPD 4 wks with EEG. If a seizure lasts > 5 min, take to nearest hospital.","- First episode of fit (seizure).
+- Tablet Levetiracetam 500 mg twice daily.
+- No driving, swimming or working at heights until review.
+- review neurology outpatient clinic (OPD) 4 weeks with EEG brain test.
+- If a seizure lasts more than 5 min, take to nearest hospital.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N19,"Inferior wall MI, PTCA to RCA done. T. Aspirin 75 mg OD, T. Ticagrelor 90 mg BD (do NOT stop for 12 months), T. Atorvastatin 80 mg HS, T. Metoprolol 25 mg BD. Cardiac rehab. Return if chest pain > 15 min, sweating or breathlessness.","- Inferior wall myocardial infarction (MI), angioplasty to right coronary artery done.
+- Tablet Aspirin 75 mg once daily, Tablet Ticagrelor 90 mg twice daily (do NOT stop for 12 months), Tablet Atorvastatin 80 mg at bedtime, Tablet Metoprolol 25 mg twice daily.
+- Cardiac rehab.
+- Return if chest pain more than 15 min, sweating or breathlessness.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N20,"Cellulitis right leg. T. Amoxicillin-clavulanate 625 mg TDS x 7 days, T. Paracetamol 650 mg SOS. Keep leg elevated. Mark edge of redness daily. r/v in 3 days. Return if redness spreads beyond the mark or fever > 101°F.","- skin infection right leg.
+- Tablet Amoxicillin-clavulanate 625 mg three times daily for 7 days, Tablet Paracetamol 650 mg if needed.
+- Keep leg raised.
+- Mark edge of redness daily.
+- review in 3 days.
+- Return if redness spreads beyond the mark or fever more than 101°F.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N21,"Acute viral hepatitis A. TB 6.8 mg/dL on discharge. Rest, normal diet, avoid alcohol and paracetamol. LFT after 1 wk. Return if confusion, excessive sleepiness, vomiting or bleeding.","- sudden viral hepatitis A.
+- total bilirubin (TB) 6.8 mg/dL on discharge.
+- Rest, normal diet, avoid alcohol and paracetamol.
+- liver function test after 1 week.
+- Return if confusion, too much sleepiness, vomiting or bleeding.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N22,"Gestational HTN, 32 wks. T. Labetalol 100 mg TDS, T. Aspirin 75 mg HS. Count foetal movements daily (at least 10 in 12 hrs). BP check twice weekly. Return immediately if headache, blurred vision, upper abdominal pain or reduced foetal movements.","- pregnancy high blood pressure, 32 weeks.
+- Tablet Labetalol 100 mg three times daily, Tablet Aspirin 75 mg at bedtime.
+- Count baby's movements daily (at least 10 in 12 hours).
+- blood pressure (BP) check twice weekly.
+- Return right away if headache, blurred vision, upper tummy pain or reduced baby's movements.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N23,"T1DM. Inj. Insulin glargine 18 units SC HS, Inj. Insulin aspart 6 units SC AC breakfast, lunch and dinner. Check CBG 4 times a day. If CBG < 70 mg/dL, take 15 g glucose and recheck in 15 min.","- type 1 diabetes.
+- Injection Insulin glargine 18 units subcutaneous at bedtime, Injection Insulin aspart 6 units subcutaneous before meals breakfast, lunch and dinner.
+- Check finger-prick blood sugar 4 times a day.
+- If finger-prick blood sugar less than 70 mg/dL, take 15 g glucose and recheck in 15 min.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N24,"5 yr old, acute otitis media. Syp. Amoxicillin 250 mg/5 ml, 7.5 ml TDS x 7 days. Syp. Paracetamol 250 mg/5 ml, 5 ml SOS for fever (min 6 hrs gap). Keep ear dry. Return if ear discharge, swelling behind the ear or high fever.","- 5 years old, sudden middle ear infection.
+- Syrup Amoxicillin 250 mg/5 ml, 7.5 ml three times daily for 7 days.
+- Syrup Paracetamol 250 mg/5 ml, 5 ml if needed for fever (min 6 hours gap).
+- Keep ear dry.
+- Return if ear discharge, swelling behind the ear or high fever.",,PASSED automatic checks - clinician to approve,{},,,,
+rule,N25,"Acute gout. T. Colchicine 0.5 mg BD x 7 days, T. Etoricoxib 90 mg OD PC x 5 days. T. Febuxostat 40 mg OD to start after 2 wks as advised in OPD. Drink 2-3 L water daily, avoid alcohol and red meat. r/v 2 wks with serum uric acid.","- sudden gout.
+- Tablet Colchicine 0.5 mg twice daily for 7 days, Tablet Etoricoxib 90 mg once daily after meals for 5 days.
+- Tablet Febuxostat 40 mg once daily to start after 2 weeks as advised in outpatient clinic (OPD).
+- Drink 2-3 L water daily, avoid alcohol and red meat.
+- review 2 weeks with serum uric acid.",,PASSED automatic checks - clinician to approve,{},,,,

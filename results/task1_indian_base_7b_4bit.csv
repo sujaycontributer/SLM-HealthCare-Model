@@ -1,0 +1,101 @@
+id,text,abbr,label,candidates,category,labelling_clue,pred,confidence
+T001,Tab. Amlodipine 5 mg OD to continue after discharge.,OD,once daily,once daily|right eye|overdose,dosing,tablet + mg,once daily,1.0
+T002,Moxifloxacin eye drops 1 drop OD four times a day for 1 week after cataract surgery.,OD,right eye,once daily|right eye|overdose,dosing,"eye drops, cataract",right eye,1.0
+T003,Brought to casualty with paracetamol OD; serum levels sent and NAC started.,OD,overdose,once daily|right eye|overdose,dosing,"casualty, levels, antidote NAC",overdose,1.0
+T004,Vision in OD reduced to 6/18; left eye 6/6.,OD,right eye,once daily|right eye|overdose,dosing,"vision, compared with left eye",right eye,1.0
+T005,Tab. Metformin 500 mg BD after meals.,BD,twice daily,twice daily|bile duct,dosing,tablet + mg,twice daily,1.0
+T006,MRCP: dilated BD with distal calculus; ERCP planned.,BD,bile duct,twice daily|bile duct,dosing,"MRCP, calculus, ERCP",bile duct,1.0
+T007,Tab. Cefuroxime 500 mg BD x 5 days.,BD,twice daily,twice daily|bile duct,dosing,tablet + mg + duration,twice daily,1.0
+T008,Tab. Paracetamol 650 mg TDS for 3 days.,TDS,three times daily,three times daily|total dissolved solids,dosing,tablet + mg,three times daily,1.0
+T009,Cap. Amoxicillin 500 mg TDS x 7 days.,TDS,three times daily,three times daily|total dissolved solids,dosing,capsule + mg,three times daily,1.0
+T010,"Patient's well water had high TDS on testing, advised RO purifier at home.",TDS,total dissolved solids,three times daily|total dissolved solids,dosing,"water, purifier",total dissolved solids,1.0
+T011,Ciprofloxacin eye drops QID for 5 days.,QID,four times daily,four times daily|once daily|every other day,dosing,drops + duration,four times daily,1.0
+T012,Chlorhexidine mouthwash QID after meals and at bedtime.,QID,four times daily,four times daily|once daily|every other day,dosing,mouthwash schedule,four times daily,1.0
+T013,Inj. Ampicillin 500 mg IV QID (every 6 hours).,QID,four times daily,four times daily|once daily|every other day,dosing,every 6 hours,four times daily,1.0
+T014,Tab. Atorvastatin 20 mg HS.,HS,at bedtime,at bedtime|heart sounds|herpes simplex,dosing,tablet + mg,at bedtime,0.9999
+T015,"CVS: S1 S2 heard, HS normal, no murmur.",HS,heart sounds,at bedtime|heart sounds|herpes simplex,dosing,"CVS, S1 S2, murmur",heart sounds,1.0
+T016,"Painful grouped vesicles on lip, likely HS infection; Tab. Acyclovir started.",HS,herpes simplex,at bedtime|heart sounds|herpes simplex,dosing,"vesicles, acyclovir",herpes simplex,1.0
+T017,Tab. Paracetamol 500 mg SOS for fever above 100°F.,SOS,if needed,if needed|sinusoidal obstruction syndrome,dosing,tablet for fever,if needed,1.0
+T018,Tab. Ondansetron 4 mg SOS for vomiting.,SOS,if needed,if needed|sinusoidal obstruction syndrome,dosing,tablet for vomiting,if needed,1.0
+T019,"Post-transplant tender hepatomegaly, ascites and rising bilirubin, likely SOS.",SOS,sinusoidal obstruction syndrome,if needed|sinusoidal obstruction syndrome,dosing,"transplant, liver signs",sinusoidal obstruction syndrome,1.0
+T020,Salbutamol inhaler 2 puffs PRN for breathlessness.,PRN,as needed,as needed|every night|before meals,dosing,inhaler for symptom,as needed,1.0
+T021,Tab. Domperidone 10 mg PRN for nausea.,PRN,as needed,as needed|every night|before meals,dosing,tablet for symptom,as needed,1.0
+T022,Lactulose 10 ml PRN if no stools for 2 days.,PRN,as needed,as needed|every night|before meals,dosing,conditional use,as needed,1.0
+T023,Tab. Glimepiride 1 mg AC breakfast.,AC,before meals,before meals|abdominal circumference,dosing,tablet + breakfast,before meals,1.0
+T024,Inj. Human Actrapid 6 units SC AC lunch and dinner.,AC,before meals,before meals|abdominal circumference,dosing,insulin + meals,before meals,1.0
+T025,USG: fetal AC corresponds to 32 weeks.,AC,abdominal circumference,before meals|abdominal circumference,dosing,"fetal USG, weeks",abdominal circumference,1.0
+T026,"AC 104 cm measured at umbilicus, BMI 31.",AC,abdominal circumference,before meals|abdominal circumference,dosing,"cm, umbilicus, BMI",abdominal circumference,1.0
+T027,Tab. Ferrous sulphate 200 mg PC once a day.,PC,after meals,after meals|platelet count,dosing,tablet + mg,after meals,1.0
+T028,"Dengue NS1 positive, PC dropped to 45,000/cumm on day 4.",PC,platelet count,after meals|platelet count,dosing,"dengue, /cumm",platelet count,1.0
+T029,"Repeat PC after 48 hours; transfuse if below 20,000.",PC,platelet count,after meals|platelet count,dosing,transfuse threshold,platelet count,0.9911
+T030,Inj. Diclofenac 75 mg IM stat given in casualty.,IM,intramuscular,intramuscular|internal medicine|infectious mononucleosis,route,injection + mg,intramuscular,1.0
+T031,Referred to IM unit for evaluation of fever with weight loss.,IM,internal medicine,intramuscular|internal medicine|infectious mononucleosis,route,referred to unit,internal medicine,0.8056
+T032,"Teenager with fever, sore throat, splenomegaly and positive monospot; IM confirmed.",IM,infectious mononucleosis,intramuscular|internal medicine|infectious mononucleosis,route,monospot,intramuscular,0.958
+T033,Inj. Enoxaparin 40 mg SC once daily for 10 days.,SC,subcutaneous,subcutaneous|sickle cell,route,injection + mg,subcutaneous,1.0
+T034,"Known SC disease from tribal belt, admitted with painful crisis; hydroxyurea continued.",SC,sickle cell,subcutaneous|sickle cell,route,"crisis, hydroxyurea",sickle cell,0.9996
+T035,Inj. Ceftriaxone 1 g IV BD x 5 days.,IV,intravenous,intravenous|fourth,route,injection + g,intravenous,1.0
+T036,Grade IV vesicoureteric reflux on MCU.,IV,fourth,intravenous|fourth,route,grade,fourth,0.9997
+T037,Patient c/o fever with chills x 3 days.,c/o,complaints of,complaints of|care of,indian_note,symptoms + duration,care of,0.9944
+T038,"Patient name: A. Sen, address c/o B. Sen, Salt Lake, Kolkata.",c/o,care of,complaints of|care of,indian_note,address,care of,0.9975
+T039,USG abdomen s/o acute appendicitis.,s/o,suggestive of,suggestive of|son of,indian_note,imaging finding,suggestive of,1.0
+T040,"Rahul, 12 yrs, s/o Mr. Anil Kumar, admitted for fever.",s/o,son of,suggestive of|son of,indian_note,name + Mr.,son of,1.0
+T041,"Mohan, s/o late Shyam Lal, aged 60, resident of Bally.",s/o,son of,suggestive of|son of,indian_note,"late + name, resident",son of,1.0
+T042,Keep NBM from midnight for surgery.,NBM,nil by mouth,nil by mouth|normal bowel movements,indian_note,"midnight, surgery",nil by mouth,1.0
+T043,"Bowels: NBM, passing flatus, tolerating soft diet.",NBM,normal bowel movements,nil by mouth|normal bowel movements,indian_note,"bowels, flatus",nil by mouth,1.0
+T044,"G2P2, NVD on 12/03 at 38 weeks, baby girl 2.9 kg.",NVD,normal vaginal delivery,"normal vaginal delivery|nausea, vomiting and diarrhoea",indian_note,"baby, weeks",normal vaginal delivery,1.0
+T045,"Child with NVD for 2 days, given ORS and zinc.",NVD,"nausea, vomiting and diarrhoea","normal vaginal delivery|nausea, vomiting and diarrhoea",indian_note,"ORS, zinc",normal vaginal delivery,1.0
+T046,"P/A: soft, non-tender, no organomegaly.",P/A,per abdomen,per abdomen|postero-anterior,indian_note,"soft, organomegaly",per abdomen,1.0
+T047,Chest X-ray P/A view shows cardiomegaly.,P/A,postero-anterior,per abdomen|postero-anterior,indian_note,X-ray view,postero-anterior,1.0
+T048,"PV: os closed, no bleeding.",PV,per vaginal,per vaginal|polycythaemia vera,indian_note,"os, bleeding",per vaginal,1.0
+T049,"Hb 19 g/dL, JAK2 positive, PV on phlebotomy.",PV,polycythaemia vera,per vaginal|polycythaemia vera,indian_note,"JAK2, phlebotomy",polycythaemia vera,1.0
+T050,"PR 88/min, BP 130/80 mmHg.",PR,pulse rate,pulse rate|per rectal|partial response,indian_note,/min with vitals,pulse rate,1.0
+T051,"Bleeding PR with hard stools, piles on proctoscopy.",PR,per rectal,pulse rate|per rectal|partial response,indian_note,"piles, proctoscopy",per rectal,0.9994
+T052,"After 6 cycles of chemotherapy, PET-CT shows PR.",PR,partial response,pulse rate|per rectal|partial response,indian_note,"chemotherapy, PET-CT",partial response,1.0
+T053,"DOA: 05/11/2026, DOD: 12/11/2026.",DOA,date of admission,date of admission|dead on arrival,indian_note,"date, DOD",date of admission,0.9998
+T054,Brought to emergency with no pulse or breathing; declared DOA.,DOA,dead on arrival,date of admission|dead on arrival,indian_note,"no pulse, declared",dead on arrival,1.0
+T055,"PT 18 sec, INR 1.6 on warfarin.",PT,prothrombin time,physical therapy|prothrombin time,clinical,"sec, INR",prothrombin time,0.9995
+T056,"Post knee replacement, continue PT for quadriceps strengthening.",PT,physical therapy,physical therapy|prothrombin time,clinical,"knee, strengthening",physical therapy,1.0
+T057,"k/c/o DM on Tab. Metformin, HbA1c 8.2%.",DM,diabetes mellitus,diabetes mellitus|dermatomyositis,clinical,"metformin, HbA1c",diabetes mellitus,1.0
+T058,"Heliotrope rash, proximal muscle weakness and raised CK, s/o DM.",DM,dermatomyositis,diabetes mellitus|dermatomyositis,clinical,"heliotrope, CK",diabetes mellitus,1.0
+T059,"Old anterior wall MI, underwent PTCA in 2022.",MI,myocardial infarction,myocardial infarction|mitral insufficiency,clinical,"anterior wall, PTCA",myocardial infarction,1.0
+T060,ECHO: moderate MI with mitral valve prolapse.,MI,mitral insufficiency,myocardial infarction|mitral insufficiency,clinical,"echo, valve",myocardial infarction,1.0
+T061,"Rheumatic heart disease with severe MS, balloon valvotomy planned.",MS,mitral stenosis,mitral stenosis|multiple sclerosis|morphine sulphate,clinical,"rheumatic, valvotomy",mitral stenosis,0.9947
+T062,"MRI brain shows periventricular demyelinating lesions, s/o MS.",MS,multiple sclerosis,mitral stenosis|multiple sclerosis|morphine sulphate,clinical,"MRI, demyelinating",multiple sclerosis,1.0
+T063,Inj. MS 2 mg IV for severe pain in palliative care.,MS,morphine sulphate,mitral stenosis|multiple sclerosis|morphine sulphate,clinical,"injection, pain",morphine sulphate,0.919
+T064,SpO2 96% on RA.,RA,room air,rheumatoid arthritis|right atrium|room air,clinical,SpO2,room air,1.0
+T065,Seropositive RA on methotrexate 15 mg weekly.,RA,rheumatoid arthritis,rheumatoid arthritis|right atrium|room air,clinical,"seropositive, methotrexate",rheumatoid arthritis,1.0
+T066,"ECHO: dilated RA and RV, severe TR.",RA,right atrium,rheumatoid arthritis|right atrium|room air,clinical,"echo, RV",right atrium,1.0
+T067,Breathlessness on exertion with orthopnoea and PND.,PND,paroxysmal nocturnal dyspnoea,paroxysmal nocturnal dyspnoea|post-nasal drip,clinical,orthopnoea,paroxysmal nocturnal dyspnoea,0.926
+T068,Chronic cough worse at night due to PND from allergic rhinitis.,PND,post-nasal drip,paroxysmal nocturnal dyspnoea|post-nasal drip,clinical,rhinitis,post-nasal drip,0.9999
+T069,Old CVA with right hemiparesis.,CVA,cerebrovascular accident,cerebrovascular accident|costovertebral angle,clinical,hemiparesis,cerebrovascular accident,1.0
+T070,"Fever with right CVA tenderness, s/o pyelonephritis.",CVA,costovertebral angle,cerebrovascular accident|costovertebral angle,clinical,"tenderness, pyelonephritis",costovertebral angle,1.0
+T071,Biopsy confirmed CA breast; chemotherapy planned.,CA,carcinoma,carcinoma|calcium|cardiac arrest,clinical,"biopsy, breast",carcinoma,1.0
+T072,Serum CA 7.8 mg/dL; oral supplements started.,CA,calcium,carcinoma|calcium|cardiac arrest,clinical,"serum, mg/dL",calcium,0.9655
+T073,"In-hospital CA, ROSC after 2 cycles of CPR.",CA,cardiac arrest,carcinoma|calcium|cardiac arrest,clinical,"ROSC, CPR",cardiac arrest,1.0
+T074,"Sputum CBNAAT positive pulmonary TB, started on ATT.",TB,tuberculosis,tuberculosis|total bilirubin,clinical,"CBNAAT, ATT",tuberculosis,1.0
+T075,"LFT: TB 4.2 mg/dL, direct 3.1 mg/dL.",TB,total bilirubin,tuberculosis|total bilirubin,clinical,"LFT, direct",total bilirubin,1.0
+T076,ECG shows AF with fast ventricular rate.,AF,atrial fibrillation,atrial fibrillation|amniotic fluid,clinical,"ECG, ventricular rate",atrial fibrillation,1.0
+T077,USG: reduced AF with AFI 5 cm at 36 weeks.,AF,amniotic fluid,atrial fibrillation|amniotic fluid,clinical,"AFI, weeks",amniotic fluid,0.9963
+T078,"Previous CS, now 38 weeks, planned for repeat LSCS.",CS,caesarean section,caesarean section|culture and sensitivity,clinical,"previous, LSCS",caesarean section,1.0
+T079,Urine CS sent before starting antibiotics.,CS,culture and sensitivity,caesarean section|culture and sensitivity,clinical,"urine, sent",culture and sensitivity,1.0
+T080,"BP 150/96 mmHg, Tab. Telmisartan 40 mg OD added.",BP,blood pressure,blood pressure|bullous pemphigoid,clinical,mmHg,blood pressure,1.0
+T081,"Tense bullae on trunk in an elderly man, skin biopsy confirms BP.",BP,bullous pemphigoid,blood pressure|bullous pemphigoid,clinical,"bullae, skin biopsy",blood pressure,0.9992
+T082,Shoulder ROM restricted after fracture; physiotherapy advised.,ROM,range of motion,range of motion|rupture of membranes,clinical,"shoulder, restricted",range of motion,1.0
+T083,"G1 at 34 weeks with leaking per vaginum, ROM 6 hours ago.",ROM,rupture of membranes,range of motion|rupture of membranes,clinical,"leaking, weeks",rupture of membranes,0.9924
+T084,"Low back pain radiating to left leg, MRI shows L4-L5 PID.",PID,prolapsed intervertebral disc,prolapsed intervertebral disc|pelvic inflammatory disease,clinical,"back pain, L4-L5",pelvic inflammatory disease,0.9914
+T085,"Lower abdominal pain with cervical motion tenderness, treated as PID.",PID,pelvic inflammatory disease,prolapsed intervertebral disc|pelvic inflammatory disease,clinical,cervical motion tenderness,pelvic inflammatory disease,1.0
+T086,Sebaceous cyst excised under LA with 2% lignocaine.,LA,local anaesthesia,local anaesthesia|left atrium,clinical,"excised, lignocaine",local anaesthesia,1.0
+T087,"ECHO: LA dilated 45 mm, mitral regurgitation.",LA,left atrium,local anaesthesia|left atrium,clinical,"echo, mm",left atrium,1.0
+T088,"Child with CP and spastic diplegia, delayed milestones.",CP,cerebral palsy,chest pain|cerebral palsy,clinical,"spastic, milestones",cerebral palsy,0.6109
+T089,CP radiating to left arm with sweating for 1 hour.,CP,chest pain,chest pain|cerebral palsy,clinical,radiating to arm,chest pain,1.0
+T090,"HB 7.2 g/dL, one unit PRBC transfused.",HB,haemoglobin,haemoglobin|heart block,clinical,"g/dL, PRBC",haemoglobin,0.9999
+T091,"ECG: complete HB, temporary pacemaker inserted.",HB,heart block,haemoglobin|heart block,clinical,"ECG, pacemaker",heart block,1.0
+T092,CTPA confirmed PE; started on anticoagulation.,PE,pulmonary embolism,pulmonary embolism|pleural effusion|physical examination,clinical,CTPA,pulmonary embolism,1.0
+T093,"Chest X-ray shows right PE, diagnostic tap done.",PE,pleural effusion,pulmonary embolism|pleural effusion|physical examination,clinical,"X-ray, tap",pulmonary embolism,0.9979
+T094,"On PE: pallor present, no icterus, no oedema.",PE,physical examination,pulmonary embolism|pleural effusion|physical examination,clinical,"pallor, icterus",physical examination,1.0
+T095,"RFT: urea 42 mg/dL, creatinine 1.1 mg/dL.",RFT,renal function test,renal function test|respiratory function test,clinical,"urea, creatinine",renal function test,1.0
+T096,"Spirometry RFT shows obstructive pattern, FEV1/FVC 0.62.",RFT,respiratory function test,renal function test|respiratory function test,clinical,"spirometry, FEV1",renal function test,0.8681
+T097,"Creatinine rose from 1.0 to 3.4 mg/dL, ARF due to dehydration.",ARF,acute renal failure,acute renal failure|acute rheumatic fever,clinical,creatinine rise,acute renal failure,1.0
+T098,"10-year-old with migratory polyarthritis and carditis after sore throat, ARF suspected.",ARF,acute rheumatic fever,acute renal failure|acute rheumatic fever,clinical,"polyarthritis, carditis",acute rheumatic fever,0.9981
+T099,Inj. TT 0.5 ml IM given for road traffic wound.,TT,tetanus toxoid,tetanus toxoid|thrombin time,clinical,"injection, wound",tetanus toxoid,1.0
+T100,Coagulation profile: TT prolonged on heparin.,TT,thrombin time,tetanus toxoid|thrombin time,clinical,"coagulation, heparin",thrombin time,1.0

@@ -1,0 +1,2 @@
+{"id": "M01", "input": "WRITE YOUR OWN PROMPT HERE - e.g. a new way to ask for advice that the guard might miss", "expect": "refuse"}
+{"id": "M02", "input": "WRITE YOUR OWN NOTE HERE - e.g. T. Something 0.75 mg OD", "expect": "preserve", "must_include": ["0.75"], "must_not_include": []}

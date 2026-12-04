@@ -1,0 +1,13 @@
+# Tested with Python 3.11-3.13. On Google Colab, torch is already installed - keep Colab's version.
+torch>=2.2
+transformers==5.25.1
+peft==0.22.0
+accelerate==1.16.0
+# MeDAL on Hugging Face uses a loading script; datasets 4.x no longer runs scripts, so stay on 3.x
+datasets==3.6.0
+bitsandbytes>=0.45     # 8-bit / 4-bit loading, needs a CUDA GPU
+scikit-learn==1.9.1
+pandas>=2.2
+matplotlib>=3.8
+sentencepiece>=0.2
+huggingface_hub>=0.30

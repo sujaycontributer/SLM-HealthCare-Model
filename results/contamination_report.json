@@ -1,0 +1,41 @@
+[
+ {
+  "pair": "indian_test vs indian_train",
+  "test_rows": 100,
+  "flagged": 0,
+  "examples": []
+ },
+ {
+  "pair": "medal_test vs medal_train+val",
+  "test_rows": 1000,
+  "flagged": 34,
+  "examples": [
+   {
+    "text": "and sequelae of varicella are rare they can cause significant mortality and morbidity in both the normal and compromised patient eight cases of pure acute TM atm following varicella have previously been reported in the literature we report the ninth case of postvaricella atm in a yearold girl her course was",
+    "contamination": "shared_8gram"
+   },
+   {
+    "text": "the effects of topical GTN in raynauds disease were compared with those of PL in a doubleblind crossover trial in patients with BL raynauds disease and an associated collagen disease",
+    "contamination": "shared_8gram"
+   },
+   {
+    "text": "initiation is a key step for regulating the level of numerous proteins within the cell in bacteria the s initiation complex directly binds to the TIR tir of the mrna how the ribosomal s subunit assembles on highly structured tir is not known using fluorescencebased experiments we assayed different mrnas that",
+    "contamination": "same_abstract;shared_8gram"
+   },
+   {
+    "text": "the aim of the present study was to investigate strains of methicillinresistant staphylococcus aureus mrsa for the presence of the lukslukf determinant of PVL and to further characterize strains found to contain the genes during the past years mrsa containing the lukslukf genes for PVL particularly those emerging outside",
+    "contamination": "shared_8gram"
+   },
+   {
+    "text": "the aim of this study was to analyze the prevalence of poor SRH according to sociodemographic variables and the presence of chronic diseases in the populations of brazil and portugal a total of individuals \u00e2\u0089\u00a5 years of age",
+    "contamination": "shared_8gram"
+   }
+  ]
+ },
+ {
+  "pair": "indian_test vs medal_train",
+  "test_rows": 100,
+  "flagged": 0,
+  "examples": []
+ }
+]

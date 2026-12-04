@@ -1,0 +1,9 @@
+models/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# MeDAL extracts are large and have their own terms - recreate them with step 1, do not commit
+data/medal_*.csv
+data/medal_candidates.json
+results/task1_medal_*.csv
+results/task1_medal_*.csv

@@ -1,0 +1,5 @@
+,n_notes,hallucination_rate_%,omission_rate_%,notes_with_omission_%,number_change_rate_%,factual_consistency_%,fk_grade_mean,flagged_for_review_%,avg_seconds_per_note,bengali_number_errors_%
+base,25.0,4.0,11.3,40.0,64.0,96.0,4.74,68.0,3.65,
+big,25.0,8.0,2.3,12.0,24.0,92.0,5.13,32.0,9.04,
+ours,25.0,0.0,10.5,28.0,56.0,100.0,4.96,68.0,5.29,68.0
+rule,25.0,0.0,0.0,0.0,0.0,100.0,7.94,0.0,0.0,

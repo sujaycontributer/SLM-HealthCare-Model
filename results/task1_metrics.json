@@ -1,0 +1,96 @@
+{
+ "indian": {
+  "rule_majority": {
+   "accuracy": 0.49,
+   "n": 100,
+   "by_category": {
+    "clinical": 0.4565,
+    "dosing": 0.5862,
+    "indian_note": 0.4444,
+    "route": 0.4286
+   }
+  },
+  "rule_keywords": {
+   "accuracy": 0.49,
+   "n": 100,
+   "by_category": {
+    "clinical": 0.4565,
+    "dosing": 0.5862,
+    "indian_note": 0.4444,
+    "route": 0.4286
+   }
+  },
+  "retrieval_tfidf": {
+   "accuracy": 0.59,
+   "n": 100,
+   "by_category": {
+    "clinical": 0.5,
+    "dosing": 0.8276,
+    "indian_note": 0.4444,
+    "route": 0.5714
+   }
+  },
+  "base_1.5b": {
+   "accuracy": 0.85,
+   "n": 100,
+   "by_category": {
+    "clinical": 0.8043,
+    "dosing": 1.0,
+    "indian_note": 0.8333,
+    "route": 0.5714
+   }
+  },
+  "base_7b_4bit": {
+   "accuracy": 0.9,
+   "n": 100,
+   "by_category": {
+    "clinical": 0.8696,
+    "dosing": 1.0,
+    "indian_note": 0.8333,
+    "route": 0.8571
+   }
+  },
+  "finetuned_1.5b": {
+   "accuracy": 0.97,
+   "n": 100,
+   "by_category": {
+    "clinical": 0.9783,
+    "dosing": 0.931,
+    "indian_note": 1.0,
+    "route": 1.0
+   }
+  },
+  "finetuned_1.5b_lennorm": {
+   "accuracy": 0.98,
+   "n": 100,
+   "by_category": {
+    "clinical": 0.9783,
+    "dosing": 0.9655,
+    "indian_note": 1.0,
+    "route": 1.0
+   }
+  }
+ },
+ "medal": {
+  "rule_majority": {
+   "accuracy": 0.2992,
+   "n": 966
+  },
+  "base_1.5b": {
+   "accuracy": 0.5083,
+   "n": 966
+  },
+  "base_7b_4bit": {
+   "accuracy": 0.576,
+   "n": 500
+  },
+  "finetuned_1.5b": {
+   "accuracy": 0.648,
+   "n": 966
+  },
+  "finetuned_1.5b_lennorm": {
+   "accuracy": 0.618,
+   "n": 966
+  }
+ }
+}
